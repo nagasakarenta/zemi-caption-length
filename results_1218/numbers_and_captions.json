@@ -1,0 +1,10429 @@
+{
+"caps": [
+{
+"image": "cats",
+"target": 5,
+"words": 11,
+"tokens": 14,
+"caption": "Two cats sleeping on a pink couch with remote controls nearby."
+},
+{
+"image": "cats",
+"target": 15,
+"words": 14,
+"tokens": 18,
+"caption": "Two tabby cats sleep peacefully on a vibrant pink couch, surrounded by remote controls."
+},
+{
+"image": "cats",
+"target": 30,
+"words": 24,
+"tokens": 29,
+"caption": "Two tabby cats sleep peacefully on a vibrant pink couch, surrounded by remote controls, with soft lighting highlighting their relaxed expressions and cozy surroundings."
+},
+{
+"image": "cats",
+"target": 60,
+"words": 53,
+"tokens": 62,
+"caption": "Two tabby cats sleep peacefully on a vibrant pink couch, their bodies curled in comfort. One cat lies on its back with its paws stretched out, while the other rests on its side, both appearing relaxed and content. Two remote controls rest nearby, adding a touch of everyday life to the cozy scene."
+},
+{
+"image": "cats",
+"target": 120,
+"words": 82,
+"tokens": 95,
+"caption": "Two tabby cats are peacefully sleeping on a vibrant pink couch, their bodies curled in comfort. The cat on the left has a green collar and is lying on its side, while the one on the right is curled up with its eyes closed. Both cats are surrounded by remote controls, suggesting a cozy, relaxed moment. The soft fabric of the couch provides a warm and inviting backdrop, enhancing the serene atmosphere. The image captures a quiet, peaceful scene of feline relaxation."
+},
+{
+"image": "cats",
+"target": "human",
+"words": 11,
+"tokens": 14,
+"caption": "A couple of cats laying on top of a pink blanket."
+},
+{
+"image": "living_room",
+"target": 5,
+"words": 16,
+"tokens": 23,
+"caption": "Warm yellow walls, wooden floor, modern kitchen with red chairs, woman at table, cozy living space."
+},
+{
+"image": "living_room",
+"target": 15,
+"words": 26,
+"tokens": 36,
+"caption": "A warm, yellow-hued kitchen and dining area with wooden floors, a woman standing by the counter, a table with chairs, and a TV on a stand."
+},
+{
+"image": "living_room",
+"target": 30,
+"words": 44,
+"tokens": 56,
+"caption": "A warm, sunlit kitchen with wooden floors and yellow walls, featuring a dining table with red chairs, a woman standing by the counter, and a TV on a stand. Large windows let in natural light, and a vase of flowers sits on the windowsill."
+},
+{
+"image": "living_room",
+"target": 60,
+"words": 54,
+"tokens": 68,
+"caption": "A warm, sunlit kitchen with wooden floors and yellow walls, featuring a dining table with red chairs, a woman standing by the counter, and a TV on a stand. Large windows let in natural light, and a vase of flowers sits on the windowsill. The room has a cozy, inviting atmosphere with modern decor."
+},
+{
+"image": "living_room",
+"target": 120,
+"words": 93,
+"tokens": 111,
+"caption": "A warm, sunlit kitchen and dining area with rich wooden floors and yellow walls, featuring a modern dining table with four wooden chairs, a woman standing by the kitchen counter, and a large window with a potted plant on the windowsill. The room is adorned with a stylish pendant light, a red vase, and a TV on a black stand. A red and white radiator sits beneath the window, and a clock hangs on the wall. The space is bright and inviting, with a cozy ambiance enhanced by natural light and warm tones."
+},
+{
+"image": "living_room",
+"target": "human",
+"words": 10,
+"tokens": 13,
+"caption": "A woman stands in the dining area at the table."
+},
+{
+"image": "skier",
+"target": 5,
+"words": 23,
+"tokens": 28,
+"caption": "A woman in a red jacket and black pants skis down a snowy slope, holding ski poles, wearing a striped hat and sunglasses."
+},
+{
+"image": "skier",
+"target": 15,
+"words": 23,
+"tokens": 28,
+"caption": "A woman in a red jacket and black pants skis down a snowy slope, wearing a striped beanie and sunglasses, holding ski poles."
+},
+{
+"image": "skier",
+"target": 30,
+"words": 34,
+"tokens": 40,
+"caption": "A woman in a red ski jacket and black pants skis down a snowy slope, wearing a striped beanie and sunglasses, holding ski poles, with a white sky and red poles in the background."
+},
+{
+"image": "skier",
+"target": 60,
+"words": 49,
+"tokens": 59,
+"caption": "A woman in a red ski jacket and black pants skis down a snowy slope, wearing a striped beanie and sunglasses. She holds ski poles, her body angled forward as she glides across the snow-covered terrain. The background features a white sky and red poles marking the ski course."
+},
+{
+"image": "skier",
+"target": 120,
+"words": 108,
+"tokens": 128,
+"caption": "A woman in a vibrant red ski jacket and black ski pants stands poised on a snowy slope, ready to glide down the hill. She wears a stylish black-and-white striped beanie and sunglasses, adding a touch of personality to her winter gear. Her blue ski boots are securely fastened to sleek skis, which are angled slightly as she prepares to ski. She holds ski poles in each hand, maintaining balance and control. The background features a pristine white landscape with red poles marking the boundaries of the ski area. The scene is bright and sunny, with the snow reflecting the light, creating a crisp and inviting winter atmosphere."
+},
+{
+"image": "skier",
+"target": "human",
+"words": 9,
+"tokens": 12,
+"caption": "A woman posing for the camera standing on skis."
+},
+{
+"image": "tennis_kids",
+"target": 5,
+"words": 17,
+"tokens": 21,
+"caption": "Group of young tennis players gather on a sunny court, proudly posing with a trophy and smiles."
+},
+{
+"image": "tennis_kids",
+"target": 15,
+"words": 27,
+"tokens": 31,
+"caption": "A group of young tennis players poses for a photo on a sunny court, with one holding a trophy and others wearing matching red and blue outfits."
+},
+{
+"image": "tennis_kids",
+"target": 30,
+"words": 33,
+"tokens": 40,
+"caption": "A group of young tennis players, dressed in colorful athletic wear, gather on a vibrant blue court, proudly posing with a trophy and smiles, under a sunny sky with trees in the background."
+},
+{
+"image": "tennis_kids",
+"target": 60,
+"words": 59,
+"tokens": 72,
+"caption": "A group of young tennis players, dressed in colorful athletic wear, gather on a vibrant blue tennis court under bright sunlight. The central figure holds a gleaming trophy, symbolizing achievement, while others stand proudly around, some with smiles and others in thoughtful poses. The backdrop features a green fence and lush trees, adding a natural charm to the scene."
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"words": 81,
+"tokens": 98,
+"caption": "A group of young tennis players, dressed in colorful athletic wear, gather on a vibrant blue tennis court under the shade of trees. The central figure, a boy in a red shirt, holds a gleaming trophy, symbolizing a recent achievement. Surrounding him are teammates and friends, all smiling and posing for the camera. The court is enclosed by a black fence, and the background reveals lush greenery. The atmosphere is cheerful and celebratory, capturing the joy of youth sports and teamwork."
+},
+{
+"image": "tennis_kids",
+"target": "human",
+"words": 8,
+"tokens": 11,
+"caption": "The people are posing for a group photo."
+},
+{
+"image": "bear",
+"target": 5,
+"words": 14,
+"tokens": 20,
+"caption": "A close-up of a brown bear with a gentle expression, resting on green grass."
+},
+{
+"image": "bear",
+"target": 15,
+"words": 15,
+"tokens": 21,
+"caption": "A close-up of a brown bear with a gentle expression, resting on vibrant green grass."
+},
+{
+"image": "bear",
+"target": 30,
+"words": 47,
+"tokens": 63,
+"caption": "A close-up of a majestic brown bear with thick fur, standing in a lush green field. Its eyes are wide and alert, and its mouth is slightly open, revealing a hint of its teeth. The bear's ears are perked up, and its fur appears soft and well-groomed."
+},
+{
+"image": "bear",
+"target": 60,
+"words": 63,
+"tokens": 83,
+"caption": "A close-up of a majestic brown bear with thick, golden fur, standing in a lush green field. Its eyes are dark and intense, gazing directly at the viewer. The bear's mouth is slightly open, revealing a hint of its teeth, and its ears are perked up, suggesting alertness. The natural sunlight highlights the texture of its fur, creating a vivid and lifelike scene."
+},
+{
+"image": "bear",
+"target": 120,
+"words": 94,
+"tokens": 120,
+"caption": "A close-up portrait of a majestic brown bear, its thick fur displaying rich golden-brown tones, set against a vibrant green grassy field. The bear's intense gaze is directed straight at the viewer, with its mouth slightly open, revealing a hint of its teeth. Its ears are perked up, suggesting alertness, and the sunlight highlights the texture of its fur. The background is softly blurred, drawing focus to the bear's powerful features and the natural setting. This image captures the essence of wild nature, with the bear as the central subject, exuding strength and tranquility."
+},
+{
+"image": "bear",
+"target": "human",
+"words": 12,
+"tokens": 16,
+"caption": "A big burly grizzly bear is show with grass in the background."
+},
+{
+"image": "stop_sign",
+"target": 5,
+"words": 11,
+"tokens": 13,
+"caption": "Stop sign on sunny day with trees and buildings in background"
+},
+{
+"image": "stop_sign",
+"target": 15,
+"words": 23,
+"tokens": 27,
+"caption": "A red stop sign stands on a sunny day, surrounded by trees and a quiet street with a white building in the background."
+},
+{
+"image": "stop_sign",
+"target": 30,
+"words": 45,
+"tokens": 55,
+"caption": "A red octagonal stop sign stands prominently on a sunny day, with trees and a white building in the background. A small vehicle is parked nearby, and the road is marked with a white arrow. The scene is peaceful, with clear skies and lush greenery."
+},
+{
+"image": "stop_sign",
+"target": 60,
+"words": 57,
+"tokens": 68,
+"caption": "A red octagonal stop sign stands prominently on a sunny day, with a clear blue sky and scattered clouds above. Trees line the street, casting shadows on the pavement, while a white building and a small vehicle are visible in the background. The scene captures a quiet, suburban street corner with a sense of calm and order."
+},
+{
+"image": "stop_sign",
+"target": 120,
+"words": 121,
+"tokens": 143,
+"caption": "A red octagonal stop sign stands prominently in the foreground of a sunny suburban street, its bold white letters spelling \"STOP\" against the vibrant red background. The sign is mounted on a metal pole, with a clear blue sky and scattered clouds above. In the background, lush green trees provide shade and frame the scene, while a white building with a sloped roof is visible across the street. A small white vehicle is parked near the building, and a few people can be seen in the distance. The road is paved, with a white arrow painted on the pavement, indicating a turn or direction. The overall atmosphere is calm and peaceful, with the bright sunlight casting soft shadows on the ground."
+},
+{
+"image": "stop_sign",
+"target": "human",
+"words": 9,
+"tokens": 15,
+"caption": "A stop sign is mounted upside-down on it's post."
+},
+{
+"image": "365642",
+"target": 5,
+"words": 16,
+"tokens": 20,
+"caption": "A woman in a black coat sits on a toilet in a dimly lit urban setting."
+},
+{
+"image": "365642",
+"target": 15,
+"words": 21,
+"tokens": 26,
+"caption": "A woman in a black coat sits on a toilet in a dimly lit urban setting, looking directly at the camera."
+},
+{
+"image": "365642",
+"target": 30,
+"words": 42,
+"tokens": 51,
+"caption": "A woman in a black coat sits on a toilet in a dimly lit urban setting, her hands in her pockets, looking directly at the camera with a serious expression. The scene is captured in black and white, emphasizing contrast and mood."
+},
+{
+"image": "365642",
+"target": 60,
+"words": 50,
+"tokens": 61,
+"caption": "A woman in a black coat sits on a toilet in a dimly lit urban setting, her hands in her pockets, looking directly at the camera. The scene is captured in black and white, with the street and sidewalk visible in the background. The image has a moody, contemplative atmosphere."
+},
+{
+"image": "365642",
+"target": 120,
+"words": 99,
+"tokens": 114,
+"caption": "A woman in a dark coat sits on a toilet in a dimly lit urban setting, her hands in her pockets and her gaze directed forward. The scene is captured in black and white, emphasizing the contrast between her dark attire and the lighter pavement. The background features a paved road with visible lines, suggesting a city street at night. The overall mood is contemplative and solitary, with the woman appearing to be in a moment of quiet reflection. The image is composed with a shallow depth of field, focusing on the woman while the surroundings are slightly blurred."
+},
+{
+"image": "365642",
+"target": "human",
+"words": 14,
+"tokens": 18,
+"caption": "A young attractive woman sitting on a toilette on the side of a street."
+},
+{
+"image": "399764",
+"target": 5,
+"words": 18,
+"tokens": 22,
+"caption": "A brown cow with a red ribbon and yellow tag, held by a man in a blue vest."
+},
+{
+"image": "399764",
+"target": 15,
+"words": 25,
+"tokens": 29,
+"caption": "A brown cow with a red ribbon and yellow tag is being held by a man in a blue vest, standing on a grassy field."
+},
+{
+"image": "399764",
+"target": 30,
+"words": 42,
+"tokens": 48,
+"caption": "A brown cow with a red ribbon and yellow tag is being held by a man in a blue vest and white shirt, standing on a grassy field. The cow has a black halter and a shiny coat, with a calm expression."
+},
+{
+"image": "399764",
+"target": 60,
+"words": 64,
+"tokens": 72,
+"caption": "A brown cow with a red ribbon and yellow tag on its ear is being held by a man in a blue vest and white shirt. The cow has a black halter and is standing on a grassy field, with a blurred background suggesting an outdoor event. The man holds the cow's lead rope, and the scene captures a moment of pride and celebration."
+},
+{
+"image": "399764",
+"target": 120,
+"words": 103,
+"tokens": 131,
+"caption": "A close-up of a brown cow with a red ribbon and yellow tag on its ear, adorned with a black halter, is being held by a man in a blue vest and white shirt. The man is holding the cow's lead rope, and the cow's face is prominently featured, with a gentle expression. The background is blurred, suggesting an outdoor setting, possibly a fair or agricultural event. The cow's coat is smooth and well-groomed, and the red ribbon signifies a prize or award. The man's hand is visible, holding the lead rope, and the overall scene conveys a sense of pride and care."
+},
+{
+"image": "399764",
+"target": "human",
+"words": 12,
+"tokens": 15,
+"caption": "A man is leading a cow with a ribbon on its neck."
+},
+{
+"image": "36660",
+"target": 5,
+"words": 22,
+"tokens": 32,
+"caption": "A disassembled black mobile phone lies on a wooden floor, with its internal circuitry exposed, surrounded by a person's feet in flip-flops."
+},
+{
+"image": "36660",
+"target": 15,
+"words": 26,
+"tokens": 37,
+"caption": "A disassembled black mobile phone lies on a wooden floor, with its internal circuitry exposed, flanked by a detached battery and a person's feet in flip-flops."
+},
+{
+"image": "36660",
+"target": 30,
+"words": 41,
+"tokens": 59,
+"caption": "A disassembled black mobile phone lies on a wooden floor, with its internal circuit board exposed. Two feet in black flip-flops with white-painted toenails frame the scene, suggesting a casual, everyday moment. The phone's casing is removed, revealing the intricate components."
+},
+{
+"image": "36660",
+"target": 60,
+"words": 67,
+"tokens": 86,
+"caption": "A disassembled black mobile phone lies on a wooden floor, its internal circuit board exposed and the casing removed. Two feet with white-painted toenails and black flip-flops are positioned on either side of the phone, suggesting a person is in the process of repairing or examining the device. The scene is simple, with a focus on the phone's internal components and the hands-on nature of the task."
+},
+{
+"image": "36660",
+"target": 120,
+"words": 89,
+"tokens": 114,
+"caption": "A close-up view of a disassembled black mobile phone lying on a worn wooden floor, with its internal circuit board exposed and the phone's casing removed. The phone is positioned between two feet wearing black flip-flops, with white-painted toenails visible. The wooden floor shows signs of wear and tear, with visible grain and scratches. The scene is captured from a top-down perspective, emphasizing the contrast between the technological device and the natural texture of the floor. The overall mood is one of curiosity and perhaps a hint of nostalgia."
+},
+{
+"image": "36660",
+"target": "human",
+"words": 12,
+"tokens": 15,
+"caption": "Someone in sandals is standing over a broken cell phone in pieces."
+},
+{
+"image": "244411",
+"target": 5,
+"words": 13,
+"tokens": 17,
+"caption": "Two black cows graze in a lush green field under a bright sky."
+},
+{
+"image": "244411",
+"target": 15,
+"words": 22,
+"tokens": 27,
+"caption": "Two black cows graze in a lush green field under a bright blue sky, with rolling hills and trees in the distance."
+},
+{
+"image": "244411",
+"target": 30,
+"words": 44,
+"tokens": 52,
+"caption": "Two black cows stand in a lush green pasture, with one facing the camera and the other turned away. Rolling hills stretch into the distance under a bright blue sky, with a few trees dotting the landscape. The scene captures a serene rural moment."
+},
+{
+"image": "244411",
+"target": 60,
+"words": 52,
+"tokens": 60,
+"caption": "Two black cows stand in a lush green pasture under a bright blue sky, with rolling hills and scattered trees in the background. The cows are grazing and one looks directly at the camera, while the other faces away. The scene is peaceful, with a few other cows resting in the distance."
+},
+{
+"image": "244411",
+"target": 120,
+"words": 91,
+"tokens": 105,
+"caption": "Two black cows stand in a lush green pasture under a bright blue sky, with rolling hills and a distant tree line in the background. The cow on the left faces the camera, while the one on the right is turned away, grazing. The field is dotted with other smaller animals, including a calf lying down near the center. The scene is peaceful, with natural sunlight illuminating the vibrant green grass and the animals' glossy coats. The overall atmosphere is serene and pastoral, capturing a tranquil moment in a rural landscape."
+},
+{
+"image": "244411",
+"target": "human",
+"words": 9,
+"tokens": 12,
+"caption": "Black cows standing in the grass of a pasture."
+},
+{
+"image": "484351",
+"target": 5,
+"words": 19,
+"tokens": 24,
+"caption": "A classroom scene with a boy eating a snack, a man in a suit smiling, and several people observing."
+},
+{
+"image": "484351",
+"target": 15,
+"words": 19,
+"tokens": 25,
+"caption": "A classroom scene with a teacher and students, some eating, others observing, with a colorful background and a flag."
+},
+{
+"image": "484351",
+"target": 30,
+"words": 33,
+"tokens": 40,
+"caption": "A classroom scene with a young boy eating a snack at a desk, surrounded by students and adults. The room is filled with educational materials, colorful decorations, and a teacher observing the students."
+},
+{
+"image": "484351",
+"target": 60,
+"words": 46,
+"tokens": 55,
+"caption": "A classroom scene with a young boy eating a snack at a desk, surrounded by students and adults. The room is filled with educational materials, colorful decorations, and a teacher observing the students. The atmosphere is lively and engaging, capturing a moment of learning and interaction."
+},
+{
+"image": "484351",
+"target": 120,
+"words": 89,
+"tokens": 107,
+"caption": "A bustling classroom scene captures a moment of interaction between a teacher and a student, both seated at desks filled with school supplies and snacks. The teacher, dressed in a suit, smiles warmly as he engages with a young boy who is eating a snack. Other students and adults are gathered around, some observing the interaction, while others are involved in their own activities. The classroom is well-lit, with colorful decorations and educational materials visible on the walls. The atmosphere is lively and collaborative, suggesting a positive learning environment."
+},
+{
+"image": "484351",
+"target": "human",
+"words": 9,
+"tokens": 12,
+"caption": "A classroom with kids and various men in suits."
+},
+{
+"image": "461275",
+"target": 5,
+"words": 13,
+"tokens": 19,
+"caption": "Two street signs for Furnace St. and Crapo St. amidst lush green trees."
+},
+{
+"image": "461275",
+"target": 15,
+"words": 19,
+"tokens": 28,
+"caption": "Two white street signs reading \"Furnace St.\" and \"Crapo St.\" on a black pole, surrounded by lush green trees."
+},
+{
+"image": "461275",
+"target": 30,
+"words": 24,
+"tokens": 33,
+"caption": "Two white street signs reading \"Furnace St.\" and \"Crapo St.\" are mounted on a black pole, surrounded by lush green trees under bright daylight."
+},
+{
+"image": "461275",
+"target": 60,
+"words": 40,
+"tokens": 52,
+"caption": "A black metal pole supports two white street signs with black lettering, reading \"FURNACE ST.\" and \"CRAPO ST.\" The signs are set against a backdrop of lush green trees, with sunlight filtering through the leaves, creating a serene, natural setting."
+},
+{
+"image": "461275",
+"target": 120,
+"words": 78,
+"tokens": 100,
+"caption": "A close-up view of a black metal pole with two white street signs, one reading \"FURNACE ST.\" and the other \"CRAPO ST.\", set against a backdrop of lush green trees. The signs are mounted at an angle, with the top sign slightly tilted to the right. The foliage is dense and vibrant, with sunlight filtering through the leaves, creating a natural, serene atmosphere. The scene captures a quiet street corner, evoking a sense of calm and everyday life."
+},
+{
+"image": "461275",
+"target": "human",
+"words": 9,
+"tokens": 14,
+"caption": "A cross road of Furnace St. and Crapo St."
+},
+{
+"image": "383621",
+"target": 5,
+"words": 13,
+"tokens": 20,
+"caption": "Airplane in flight with \"express\" written on side, cloudy sky, tall pole nearby."
+},
+{
+"image": "383621",
+"target": 15,
+"words": 20,
+"tokens": 27,
+"caption": "A white \"express\" airplane soars through a cloudy sky, its propellers spinning as it flies near a tall communication tower."
+},
+{
+"image": "383621",
+"target": 30,
+"words": 21,
+"tokens": 28,
+"caption": "A white \"Express\" airplane with propellers in flight against a cloudy sky, with a tall mast visible on the right side."
+},
+{
+"image": "383621",
+"target": 60,
+"words": 54,
+"tokens": 69,
+"caption": "A white \"Express\" airplane with propellers in flight against a cloudy sky, captured from a side angle. The aircraft is in mid-air, with its landing gear down, and a tall mast or antenna visible on the right side of the frame. The sky is overcast, and the plane appears to be ascending or descending."
+},
+{
+"image": "383621",
+"target": 120,
+"words": 109,
+"tokens": 144,
+"caption": "A sleek, light-blue airplane with the word \"express\" prominently displayed on its side soars through a cloudy sky. The aircraft, a propeller-driven model, is captured mid-flight, angled slightly upward, suggesting it's either taking off or descending. Its wings are spread wide, and the propellers are in motion, adding a sense of dynamic movement. The background is filled with soft, diffused clouds, creating a serene yet dramatic atmosphere. On the right side of the image, a tall, slender pole stands, possibly part of a communication or navigation tower. The overall scene conveys a sense of travel and adventure, with the airplane as the central focus against the vast, open sky."
+},
+{
+"image": "383621",
+"target": "human",
+"words": 8,
+"tokens": 12,
+"caption": "Commercial airliner flying  near mast on cloudy day."
+},
+{
+"image": "288882",
+"target": 5,
+"words": 14,
+"tokens": 18,
+"caption": "Two giraffes stand in front of a building with bare trees in the background."
+},
+{
+"image": "288882",
+"target": 15,
+"words": 24,
+"tokens": 30,
+"caption": "Two giraffes stand in a zoo enclosure, one stretching its neck toward the other, against a backdrop of bare trees and a brick building."
+},
+{
+"image": "288882",
+"target": 30,
+"words": 36,
+"tokens": 45,
+"caption": "Two giraffes stand in a zoo enclosure, one with its neck curved over the other, against a backdrop of bare trees and a beige building. The giraffes' distinctive spotted patterns are clearly visible under bright daylight."
+},
+{
+"image": "288882",
+"target": 60,
+"words": 55,
+"tokens": 65,
+"caption": "Two giraffes stand in front of a brick building with bare trees in the background. The giraffe on the left has its neck curved over the other, creating a playful interaction. The second giraffe stands tall, facing away from the camera. The scene is set in a sunny, open area with a clear blue sky."
+},
+{
+"image": "288882",
+"target": 120,
+"words": 113,
+"tokens": 133,
+"caption": "Two giraffes stand in front of a stone building with bare trees in the background, their long necks intertwined in a playful display. The giraffe on the left has its neck curved over the other, creating a striking silhouette against the clear sky. The second giraffe stands with its back to the camera, showcasing its distinctive spotted pattern. The scene is set in a naturalistic enclosure, with a chain-link fence and a white door visible in the background. The sunlight highlights the intricate details of their coats and the texture of the surrounding environment. This image captures a moment of gentle interaction between the two animals, evoking a sense of harmony and connection."
+},
+{
+"image": "288882",
+"target": "human",
+"words": 11,
+"tokens": 15,
+"caption": "Two large giraffes inside a fenced area interact with one another"
+},
+{
+"image": "453981",
+"target": 5,
+"words": 9,
+"tokens": 13,
+"caption": "Two black bears playfully wrestling on a grassy field."
+},
+{
+"image": "453981",
+"target": 15,
+"words": 17,
+"tokens": 22,
+"caption": "Two black bears playfully wrestle on vibrant green grass, their fur dark and glossy under natural light."
+},
+{
+"image": "453981",
+"target": 30,
+"words": 40,
+"tokens": 51,
+"caption": "Two black bears playfully wrestle on a vibrant green lawn, their fur dark and glossy, with one bear gently biting the other's ear. The scene captures a moment of playful affection in nature, set against a lush, sunlit grassy field."
+},
+{
+"image": "453981",
+"target": 60,
+"words": 64,
+"tokens": 77,
+"caption": "Two black bears playfully wrestle on a vibrant green lawn, their fur dark and glossy under natural light. One bear lies on its back with its paws raised, while the other gently nuzzles its head, creating a heartwarming scene of playful affection. The grassy background adds a natural, serene touch to the image, capturing a moment of pure joy and connection between the animals."
+},
+{
+"image": "453981",
+"target": 120,
+"words": 99,
+"tokens": 123,
+"caption": "Two black bears are playfully wrestling on a vibrant green lawn. The bear on the left, with a white patch on its face, lies on its back, while the other bear, with a lighter-colored snout, is on top, playfully biting its ear. Their fur is sleek and dark, contrasting with the lush grass around them. The scene captures a moment of playful interaction between the two animals, set in a natural outdoor environment. The sunlight highlights the texture of their fur and the soft blades of grass. This image evokes a sense of joy and companionship in the wild."
+},
+{
+"image": "453981",
+"target": "human",
+"words": 9,
+"tokens": 11,
+"caption": "two baby animals are play fighting with eat other"
+},
+{
+"image": "341469",
+"target": 5,
+"words": 13,
+"tokens": 21,
+"caption": "Man stands beside red luggage, holding a Tripit sign, in a travel-themed setting."
+},
+{
+"image": "341469",
+"target": 15,
+"words": 43,
+"tokens": 57,
+"caption": "A man stands beside a stack of vibrant red suitcases, holding a \"Tripit\" sign that declares it the \"Best Travel App.\" The scene is set in a bright, modern space with a bicycle and a blue floor, suggesting a travel-themed event or exhibition."
+},
+{
+"image": "341469",
+"target": 30,
+"words": 42,
+"tokens": 54,
+"caption": "A man stands beside a vibrant display of red luggage, with a sign proudly declaring \"Tripit: Best Travel App.\" The scene is set in a bright, modern space, likely a travel expo or store, with a bicycle and a clean, organized backdrop."
+},
+{
+"image": "341469",
+"target": 60,
+"words": 62,
+"tokens": 80,
+"caption": "A man stands beside a vibrant display of red luggage, with a prominent sign reading \"Tripit: Best Travel App\" on a cart. The scene is set in a bright, modern space, likely a travel expo or store, with a bicycle and a blue floor visible in the background. The man wears a checkered shirt and jeans, adding to the casual, travel-ready atmosphere."
+},
+{
+"image": "341469",
+"target": 120,
+"words": 99,
+"tokens": 120,
+"caption": "A man in a pink and white checkered shirt stands beside a vibrant display of red luggage, with a prominent sign reading \"Tripit\" and \"Best Travel App\" in the background. The luggage, including a large suitcase, a smaller one, and a red travel bag, is arranged on a black stand. The man is positioned in front of a window, with a bicycle partially visible on the right side of the image. The setting appears to be a travel or retail environment, possibly a store or exhibition space. The overall scene conveys a sense of travel readiness and modern convenience."
+},
+{
+"image": "341469",
+"target": "human",
+"words": 8,
+"tokens": 12,
+"caption": "A man standing next to suitcases and bags."
+},
+{
+"image": "557672",
+"target": 5,
+"words": 12,
+"tokens": 17,
+"caption": "Woman with orange umbrella, wearing pink patterned top, walking on sunny day."
+},
+{
+"image": "557672",
+"target": 15,
+"words": 24,
+"tokens": 29,
+"caption": "A woman with short hair holds an orange umbrella, wearing a pink patterned tank top and a black backpack, walking on a sunny day."
+},
+{
+"image": "557672",
+"target": 30,
+"words": 41,
+"tokens": 49,
+"caption": "A woman with short hair holds an orange umbrella, viewed from behind, wearing a pink patterned tank top and a black backpack. She stands on a sunny walkway with a metal railing, and a person in the background is partially visible."
+},
+{
+"image": "557672",
+"target": 60,
+"words": 66,
+"tokens": 78,
+"caption": "A woman with short hair holds a bright orange umbrella, viewed from behind, as she walks along a sunny path. She wears a pink and white patterned tank top with a black backpack strap visible. The background features a dark metal railing and a blurred figure in the distance, suggesting a public walkway. The scene is bathed in warm sunlight, creating a vibrant and casual atmosphere."
+},
+{
+"image": "557672",
+"target": 120,
+"words": 101,
+"tokens": 117,
+"caption": "A woman with short hair, viewed from behind, holds a bright orange umbrella, shielding herself from the sun. She wears a pink tank top with a pattern of elephants and carries a black backpack with a visible brand logo. The scene is set on a sunny day, with a black metal railing on the left and a blurred figure in the background. The sunlight casts a warm glow on the woman and the umbrella, creating a vibrant and lively atmosphere. The image captures a moment of everyday life, with the woman walking along a path, possibly on a bridge or walkway."
+},
+{
+"image": "557672",
+"target": "human",
+"words": 10,
+"tokens": 13,
+"caption": "A woman walking down a street holding an orange umbrella."
+},
+{
+"image": "206027",
+"target": 5,
+"words": 11,
+"tokens": 19,
+"caption": "Pizza slice with sauce on table, soda bottle, condiments, dark table."
+},
+{
+"image": "206027",
+"target": 15,
+"words": 31,
+"tokens": 38,
+"caption": "A slice of pizza with a creamy sauce on top sits on a white paper plate, accompanied by a bottle of Coca-Cola Zero and condiment bottles on a dark wooden table."
+},
+{
+"image": "206027",
+"target": 30,
+"words": 30,
+"tokens": 37,
+"caption": "A slice of pizza with a creamy sauce drizzle sits on a white paper plate, accompanied by a bottle of Coca-Cola Zero and condiment bottles on a dark wooden table."
+},
+{
+"image": "206027",
+"target": 60,
+"words": 56,
+"tokens": 67,
+"caption": "A slice of pizza with a creamy sauce drizzle sits on a white paper plate, accompanied by a bottle of Coca-Cola Zero and condiment bottles on a dark wooden table. The pizza is topped with herbs and a sprinkle of seasoning, and the scene is set in a casual dining environment with a warm, inviting ambiance."
+},
+{
+"image": "206027",
+"target": 120,
+"words": 83,
+"tokens": 101,
+"caption": "A slice of pizza with a creamy sauce drizzled over it sits on a white paper plate, placed on a dark wooden table. In the background, a bottle of Coca-Cola Zero stands next to two condiment bottles, one containing a creamy white sauce and the other a pinkish-orange sauce. The scene is set in a casual dining environment, with a napkin visible beneath the plate. The lighting is warm, highlighting the textures of the pizza and the glossy surface of the soda bottle."
+},
+{
+"image": "206027",
+"target": "human",
+"words": 11,
+"tokens": 14,
+"caption": "A slice of pizza that is on top of a napkin."
+},
+{
+"image": "477955",
+"target": 5,
+"words": 16,
+"tokens": 21,
+"caption": "Surfer in wetsuit holds kite lines, kite soaring high above ocean waves under clear blue sky."
+},
+{
+"image": "477955",
+"target": 15,
+"words": 24,
+"tokens": 31,
+"caption": "A surfer in a wetsuit stands on the beach, holding a kiteboarding control bar, with a vibrant blue sky and ocean in the background."
+},
+{
+"image": "477955",
+"target": 30,
+"words": 41,
+"tokens": 49,
+"caption": "A surfer stands on the shore, holding onto the lines of a kite, as the vibrant blue sky stretches above the ocean. The kite soars high, pulling the surfer along the waves, with distant kites and the horizon completing the scene."
+},
+{
+"image": "477955",
+"target": 60,
+"words": 65,
+"tokens": 75,
+"caption": "A surfer stands on the shore, holding onto the lines of a large kite that soars high above the clear blue sky. The vibrant turquoise ocean waves gently lap at the shore, while distant kites dance in the wind. The sun shines brightly, casting a warm glow over the scene, capturing the thrill of kiteboarding against the backdrop of a perfect day at the beach."
+},
+{
+"image": "477955",
+"target": 120,
+"words": 114,
+"tokens": 132,
+"caption": "A surfer stands at the edge of the ocean, holding onto the lines of a large kite that soars high above the clear blue sky. The vibrant turquoise water gently laps at the shore, while distant kites dance in the wind. The surfer, clad in a black wetsuit, grips the control bar with focus, ready to harness the power of the wind. The sun shines brightly, casting a warm glow over the scene, and the horizon stretches far into the distance, where a faint silhouette of land meets the sea. This is a moment of pure adventure and freedom, capturing the thrill of kiteboarding against the backdrop of a perfect day at the beach."
+},
+{
+"image": "477955",
+"target": "human",
+"words": 9,
+"tokens": 12,
+"caption": "a para sailor launching his sail at the beach."
+},
+{
+"image": "134856",
+"target": 5,
+"words": 22,
+"tokens": 27,
+"caption": "Two riders on horseback traverse the wet sand near the ocean's edge, with a hazy shoreline and distant trees in the background."
+},
+{
+"image": "134856",
+"target": 15,
+"words": 20,
+"tokens": 26,
+"caption": "Two riders on horseback traverse a misty beach, with a distant tree-lined shore and calm sea under a hazy sky."
+},
+{
+"image": "134856",
+"target": 30,
+"words": 25,
+"tokens": 31,
+"caption": "Two riders on horseback traverse the wet sand near the ocean's edge, with a misty, hazy landscape and distant green hills under a pale sky."
+},
+{
+"image": "134856",
+"target": 60,
+"words": 55,
+"tokens": 68,
+"caption": "Two riders on horseback traverse the wet sand of a serene beach, with gentle waves lapping at the shore. The distant shoreline is lined with lush green hills and scattered houses, all shrouded in a soft, hazy atmosphere. The scene captures a tranquil moment of nature and human activity, evoking a sense of peaceful solitude."
+},
+{
+"image": "134856",
+"target": 120,
+"words": 87,
+"tokens": 108,
+"caption": "Two riders on horseback traverse the wet, sandy shore of a tranquil beach, their figures silhouetted against the calm, misty sea. The distant shoreline is lined with lush green hills and scattered houses, partially obscured by a hazy, overcast sky. The water gently laps at the shore, creating small waves that ripple across the sand. The scene is serene and peaceful, capturing a quiet moment of nature and human activity in harmony. The overall atmosphere is calm and slightly melancholic, evoking a sense of solitude and tranquility."
+},
+{
+"image": "134856",
+"target": "human",
+"words": 12,
+"tokens": 15,
+"caption": "Three people on horseback ride along the beach while waves come in."
+},
+{
+"image": "267940",
+"target": 5,
+"words": 13,
+"tokens": 18,
+"caption": "White ferry SKANEVIK docked at calm harbor with snowy mountains in the background."
+},
+{
+"image": "267940",
+"target": 15,
+"words": 28,
+"tokens": 41,
+"caption": "A large white ferry named \"SKANEVIK\" rests at a dock, its reflection mirrored perfectly in calm, dark water under an overcast sky, with snow-capped mountains in the background."
+},
+{
+"image": "267940",
+"target": 30,
+"words": 41,
+"tokens": 55,
+"caption": "A large white ferry named \"SKANEVIK\" rests at a dock under a cloudy sky, its reflection mirrored perfectly in the calm water. Snow-capped mountains loom in the background, while quaint houses line the shore, creating a serene and picturesque coastal scene."
+},
+{
+"image": "267940",
+"target": 60,
+"words": 58,
+"tokens": 75,
+"caption": "A serene coastal scene features a white ferry named \"SKANEVIK\" docked at a wooden pier under an overcast sky. The calm water reflects the ship and surrounding buildings, creating a mirror-like effect. Snow-capped mountains loom in the background, adding depth to the tranquil landscape. The atmosphere is peaceful, with soft lighting enhancing the natural beauty of the harbor."
+},
+{
+"image": "267940",
+"target": 120,
+"words": 96,
+"tokens": 129,
+"caption": "A serene maritime scene captures a large white ferry named \"SKANEVIK\" docked at a calm harbor under an overcast sky. The vessel, with its black hull and red lifeboats, reflects perfectly in the still, dark water, creating a mirror-like effect. Snow-capped mountains rise in the background, adding depth and grandeur to the landscape. The surrounding area features quaint buildings, including a red-roofed house, nestled along the shoreline. A wooden pier extends into the water, its silhouette mirrored in the calm surface. The overall atmosphere is tranquil and picturesque, evoking a sense of peacefulness and natural beauty."
+},
+{
+"image": "267940",
+"target": "human",
+"words": 11,
+"tokens": 14,
+"caption": "A ferry the is pulling into the dock for off loading."
+},
+{
+"image": "135561",
+"target": 5,
+"words": 8,
+"tokens": 13,
+"caption": "Kitchen with white cabinets, refrigerator, and overhead lights."
+},
+{
+"image": "135561",
+"target": 15,
+"words": 20,
+"tokens": 26,
+"caption": "A cozy kitchen with white cabinets, a refrigerator adorned with magnets, a small fan on top, and bright overhead lighting."
+},
+{
+"image": "135561",
+"target": 30,
+"words": 39,
+"tokens": 48,
+"caption": "A cozy kitchen with white cabinets, a refrigerator adorned with magnets, and a small fan on top. The ceiling lights illuminate the space, and shelves hold various items. A toaster sits on the counter, and a blender is nearby."
+},
+{
+"image": "135561",
+"target": 60,
+"words": 59,
+"tokens": 71,
+"caption": "A cozy kitchen with white cabinets, a refrigerator adorned with magnets, and a small fan on top. The ceiling features modern track lighting, illuminating the space. A toaster sits on the counter, and a box of tea is visible. The shelves hold various items, and a door is open in the background. The overall atmosphere is warm and inviting."
+},
+{
+"image": "135561",
+"target": 120,
+"words": 85,
+"tokens": 102,
+"caption": "A cozy kitchen with white cabinets and a light green ceiling, illuminated by three modern track lights. A white refrigerator adorned with magnets and papers stands beside a small fan on top of the unit. Below, a toaster and a blender sit on the countertop, alongside a box of tea. Open shelving holds various kitchen items, including a teapot and a clock. The space is warm and lived-in, with a hint of a white door in the background. The overall atmosphere is inviting and functional."
+},
+{
+"image": "135561",
+"target": "human",
+"words": 13,
+"tokens": 16,
+"caption": "The kitchen is lit with overhead lights, shining on the cupboard and sink"
+},
+{
+"image": "91495",
+"target": 5,
+"words": 10,
+"tokens": 14,
+"caption": "Baseball player leaps to catch ball, teammate slides into base."
+},
+{
+"image": "91495",
+"target": 15,
+"words": 14,
+"tokens": 23,
+"caption": "Baseball player leaps to catch ball, teammate slides into base, game in progress, 2012."
+},
+{
+"image": "91495",
+"target": 30,
+"words": 35,
+"tokens": 42,
+"caption": "A baseball player in a white uniform leaps to catch a ball, while another player in a gray uniform slides into a base. The scene captures the intensity of the game on a well-lit field."
+},
+{
+"image": "91495",
+"target": 60,
+"words": 72,
+"tokens": 84,
+"caption": "A baseball player in a white uniform leaps into the air, catching a ball with his glove, while another player in a gray uniform lies on the ground, seemingly injured or exhausted. The scene takes place on a well-lit baseball field, with the player in white appearing to be the pitcher or catcher, and the player in gray possibly the batter. The image captures a moment of intense action during a game."
+},
+{
+"image": "91495",
+"target": 120,
+"words": 108,
+"tokens": 131,
+"caption": "A dynamic baseball scene captures a pivotal moment during a game. A player in a white uniform with yellow stripes and a black cap is mid-air, leaping to catch a ball, while another player in a gray uniform with the number 3 on the back is sliding on the ground. The setting is a well-lit baseball field with a green outfield and a dirt infield. The player in white appears focused and determined, while the player on the ground is in a low, intense position. The image is sharp and detailed, highlighting the athleticism and intensity of the sport. The photo is credited to \"MARK E IMAGE 2012\"."
+},
+{
+"image": "91495",
+"target": "human",
+"words": 10,
+"tokens": 14,
+"caption": "Baseballs players sliding to base and jumping during the game."
+},
+{
+"image": "235784",
+"target": 5,
+"words": 13,
+"tokens": 17,
+"caption": "Sunset on snow, person with backpack and poles stands in vast white landscape."
+},
+{
+"image": "235784",
+"target": 15,
+"words": 23,
+"tokens": 29,
+"caption": "A person in red pants and a backpack stands on snow, holding ski poles, with the sun setting over a vast, frozen landscape."
+},
+{
+"image": "235784",
+"target": 30,
+"words": 44,
+"tokens": 53,
+"caption": "A person in vibrant red pants and a red beanie stands on a vast, snow-covered plain at sunset, holding ski poles. They wear a backpack and a white scarf, gazing into the distance as the sun casts a golden glow over the frozen landscape."
+},
+{
+"image": "235784",
+"target": 60,
+"words": 52,
+"tokens": 66,
+"caption": "A person stands on a vast, snow-covered landscape at sunset, wearing a red beanie, a white scarf, and bright orange pants. They hold ski poles, with a backpack on their back, and gaze toward the horizon. The sun casts a golden glow across the icy terrain, creating a serene and adventurous atmosphere."
+},
+{
+"image": "235784",
+"target": 120,
+"words": 95,
+"tokens": 113,
+"caption": "A lone hiker stands on a vast, snow-covered plain at sunset, their silhouette illuminated by the golden glow of the setting sun. The individual is dressed warmly in a red beanie, a thick scarf, and bright orange ski pants, with a large backpack suggesting a long journey. They hold ski poles, poised as if ready to continue their trek across the frozen landscape. The horizon stretches endlessly, blending the sky and sea into a serene, tranquil scene. The soft light casts long shadows across the snow, enhancing the peaceful and adventurous atmosphere of the moment."
+},
+{
+"image": "235784",
+"target": "human",
+"words": 10,
+"tokens": 13,
+"caption": "A women who is walking in the snow on skis."
+},
+{
+"image": "506310",
+"target": 5,
+"words": 12,
+"tokens": 15,
+"caption": "Old refrigerator open in rustic wooden room with posters and worn floor."
+},
+{
+"image": "506310",
+"target": 15,
+"words": 29,
+"tokens": 37,
+"caption": "A cluttered, rustic room with an open refrigerator, wooden walls, and a purple cloth on the ceiling. A poster of a man with a mask hangs on the wall."
+},
+{
+"image": "506310",
+"target": 30,
+"words": 44,
+"tokens": 53,
+"caption": "A cluttered, rustic room with a vintage refrigerator open to reveal a dark interior. The walls are covered in posters and old papers, and a purple cloth hangs from the ceiling. The floor is worn, with a patterned rug and a small wooden box."
+},
+{
+"image": "506310",
+"target": 60,
+"words": 57,
+"tokens": 68,
+"caption": "A rustic, dimly lit room with a wooden ceiling and walls covered in posters and old papers. A vintage refrigerator stands open in the center, revealing its empty interior. The floor is worn, with a patterned rug and a small cardboard box nearby. The space feels abandoned yet cozy, with a purple cloth draped over the ceiling."
+},
+{
+"image": "506310",
+"target": 120,
+"words": 100,
+"tokens": 126,
+"caption": "A dimly lit, rustic room with wooden walls and a purple fabric draped over the ceiling. The central focus is an old, white refrigerator with its door open, revealing a dark, empty interior. The refrigerator is positioned in the center of the room, with a small, worn-out door on the left side. The floor is covered in worn-out carpeting and a few scattered pieces of debris. On the right wall, there are several posters and papers, including one featuring a man with a mask. The overall atmosphere is one of decay and abandonment, with a sense of mystery and intrigue."
+},
+{
+"image": "506310",
+"target": "human",
+"words": 13,
+"tokens": 16,
+"caption": "A room with an empty and open refrigerator and a shelf of bottles."
+},
+{
+"image": "574315",
+"target": 5,
+"words": 11,
+"tokens": 13,
+"caption": "Cat resting on laptop keyboard with person in red shirt nearby"
+},
+{
+"image": "574315",
+"target": 15,
+"words": 29,
+"tokens": 36,
+"caption": "A tabby cat lounges on a laptop keyboard, gazing directly at the camera with wide, curious eyes, while a person in a red shirt sits nearby on a couch."
+},
+{
+"image": "574315",
+"target": 30,
+"words": 37,
+"tokens": 45,
+"caption": "A tabby cat with striking green eyes lounges comfortably on a laptop, its paws resting gently on the keyboard. The person in a red shirt sits beside it, creating a cozy, relaxed scene on a dark couch."
+},
+{
+"image": "574315",
+"target": 60,
+"words": 57,
+"tokens": 73,
+"caption": "A tabby cat with striking green eyes lounges comfortably on a silver laptop, its paws resting gently on the keyboard. The cat's gaze is directed straight at the camera, exuding a calm and curious demeanor. A person in a red shirt sits beside the laptop, partially visible, creating a cozy, relaxed atmosphere in a dimly lit room."
+},
+{
+"image": "574315",
+"target": 120,
+"words": 94,
+"tokens": 115,
+"caption": "A tabby cat with striking green eyes lounges comfortably on the keyboard of a silver laptop, its paws resting gently on the touchpad. The cat's gaze is directed straight at the camera, giving it an alert and curious expression. The laptop is placed on a dark brown couch, and a person wearing a red shirt is partially visible, sitting beside the cat. The scene is well-lit, highlighting the cat's fur patterns and the sleek design of the laptop. The overall atmosphere is cozy and relaxed, capturing a charming moment of feline companionship with technology."
+},
+{
+"image": "574315",
+"target": "human",
+"words": 10,
+"tokens": 13,
+"caption": "A cat resting on a laptop next to a person."
+},
+{
+"image": "142585",
+"target": 5,
+"words": 15,
+"tokens": 20,
+"caption": "Busy street scene with traffic lights, a silver van, and a woman on a motorcycle."
+},
+{
+"image": "142585",
+"target": 15,
+"words": 19,
+"tokens": 26,
+"caption": "Busy street scene with traffic lights showing 18, silver van, people on motorcycles, and a red bus partially visible."
+},
+{
+"image": "142585",
+"target": 30,
+"words": 43,
+"tokens": 53,
+"caption": "A bustling urban street scene with a silver van and a motorcycle in traffic, red traffic lights signaling, and a woman in a yellow sari riding the motorcycle. The background features a bridge, billboards, and a statue, capturing a vibrant city life moment."
+},
+{
+"image": "142585",
+"target": 60,
+"words": 65,
+"tokens": 85,
+"caption": "A bustling urban street scene with a silver minivan and a motorcycle in traffic, a woman in a yellow sari riding the bike, and a red traffic light showing \"18\" in the background. Overhead, a bridge with a digital clock displaying \"18\" and a sign for \"TATA Indicom\" is visible. The setting is busy with vehicles and signs, capturing a typical day in a city."
+},
+{
+"image": "142585",
+"target": 120,
+"words": 102,
+"tokens": 138,
+"caption": "A bustling urban street scene captures a moment of traffic congestion under a concrete overpass. A silver minivan, with a visible license plate reading \"TN-09-AH-2872,\" is at the center of the frame, surrounded by other vehicles. A woman in a yellow sari sits on a motorcycle, her back to the camera, as she navigates through the traffic. The red traffic lights above display the number 18, indicating a stop signal. In the background, a large billboard with the word \"R\" is visible, along with a statue on a pedestal. The sky is overcast, and the overall atmosphere suggests a busy city environment."
+},
+{
+"image": "142585",
+"target": "human",
+"words": 8,
+"tokens": 11,
+"caption": "A couple of vehicles are side by side."
+},
+{
+"image": "293474",
+"target": 5,
+"words": 8,
+"tokens": 11,
+"caption": "Yellow fire hydrant on sidewalk near store window"
+},
+{
+"image": "293474",
+"target": 15,
+"words": 25,
+"tokens": 30,
+"caption": "A bright yellow fire hydrant with a black top stands on a sidewalk, next to a stone building with a shop window displaying used textbooks."
+},
+{
+"image": "293474",
+"target": 30,
+"words": 43,
+"tokens": 59,
+"caption": "A vibrant yellow fire hydrant with a black top stands on a concrete sidewalk, adjacent to a stone building. A shop window displays mannequins and a \"USED\" sign, with a \"save 25% now!\" promotion visible. The scene captures a typical urban street corner."
+},
+{
+"image": "293474",
+"target": 60,
+"words": 55,
+"tokens": 66,
+"caption": "A vibrant yellow fire hydrant with a black top stands on a concrete sidewalk, positioned in front of a stone building. A shop window with a \"USED\" sign and a mannequin in a green shirt is visible in the background. The scene is set on a quiet street, with the hydrant as the focal point."
+},
+{
+"image": "293474",
+"target": 120,
+"words": 98,
+"tokens": 125,
+"caption": "A vibrant yellow fire hydrant with a black top stands prominently on a concrete sidewalk, positioned in front of a stone building. The hydrant features a chain attached to its side, adding a touch of detail. Behind it, a storefront window displays mannequins dressed in green and white clothing, with a sign advertising \"USED textbooks\" and a \"save 25% now\" offer. The window has a blue frame, and the building's facade is made of large, textured stone blocks. The scene is set on a quiet street, with the hydrant serving as a focal point amidst the urban environment."
+},
+{
+"image": "293474",
+"target": "human",
+"words": 9,
+"tokens": 12,
+"caption": "a yellow and black fire hydrant on the sidewalk"
+},
+{
+"image": "95786",
+"target": 5,
+"words": 12,
+"tokens": 19,
+"caption": "Ceramic vases in earthy tones, softly lit, with a warm, artistic feel."
+},
+{
+"image": "95786",
+"target": 15,
+"words": 18,
+"tokens": 23,
+"caption": "Three handmade ceramic pots in earthy tones, one with a dripping paint effect, arranged on a floral cloth."
+},
+{
+"image": "95786",
+"target": 30,
+"words": 24,
+"tokens": 33,
+"caption": "A close-up of three handmade ceramic pots with earthy tones, featuring a matte finish and abstract paint drips, arranged on a soft, patterned cloth."
+},
+{
+"image": "95786",
+"target": 60,
+"words": 65,
+"tokens": 82,
+"caption": "A close-up view of three handmade ceramic pots with a rustic, earthy aesthetic. The foreground features a matte terracotta pot with a smooth, rounded shape, while the background showcases a white pot with a subtle, abstract dripping pattern. The third pot, in the lower right, is a simple, unadorned clay cup. All are placed on a soft, textured surface with a hint of floral pattern."
+},
+{
+"image": "95786",
+"target": 120,
+"words": 92,
+"tokens": 116,
+"caption": "A close-up view of three handcrafted ceramic pieces arranged on a soft, patterned surface. The foreground features a matte, terracotta-colored vase with a smooth, rounded shape and a dark interior. Behind it, a larger, white vase with a subtle, abstract dripping pattern in a muted pink hue adds texture and visual interest. To the right, a smaller, cylindrical cup with a smooth, earthy tone sits in focus, its interior reflecting a gentle light. The soft lighting enhances the natural textures and warm tones of the ceramics, creating a serene and artistic composition."
+},
+{
+"image": "95786",
+"target": "human",
+"words": 10,
+"tokens": 13,
+"caption": "there are three vases made of clay on a table"
+},
+{
+"image": "69356",
+"target": 5,
+"words": 21,
+"tokens": 28,
+"caption": "A vibrant fruit market stall under a tree, featuring bananas, oranges, and apples, with a man and a woman standing nearby."
+},
+{
+"image": "69356",
+"target": 15,
+"words": 20,
+"tokens": 27,
+"caption": "A vibrant fruit market stall under a tree, featuring bananas, oranges, and apples, with a man and woman standing nearby."
+},
+{
+"image": "69356",
+"target": 30,
+"words": 36,
+"tokens": 44,
+"caption": "A vibrant street market scene featuring a man and a woman selling fresh fruits like bananas, oranges, and apples. The vendor stands beside a colorful fruit stand under a large tree, with a bustling urban backdrop."
+},
+{
+"image": "69356",
+"target": 60,
+"words": 50,
+"tokens": 62,
+"caption": "A vibrant street market scene featuring a man and a woman standing beside a colorful fruit stall. The stall is laden with fresh produce including bananas, oranges, apples, and melons, all displayed in crates and bags. The setting is lively, with lush green trees providing shade and a bustling atmosphere."
+},
+{
+"image": "69356",
+"target": 120,
+"words": 102,
+"tokens": 123,
+"caption": "A vibrant street market scene featuring a man and a woman standing beside a colorful fruit stall. The man, dressed in a light plaid shirt and gray trousers, stands beside a cart overflowing with fresh produce, including bananas, oranges, apples, and melons. The woman, wearing a traditional orange and green sari, stands nearby, smiling at the camera. The stall is set under the shade of a large tree, with a white fence and a few pedestrians visible in the background. The ground is paved, and the atmosphere is lively and bustling, capturing the essence of a local market in a sunny day."
+},
+{
+"image": "69356",
+"target": "human",
+"words": 9,
+"tokens": 12,
+"caption": "A woman standing in front of a fruit stand."
+}
+],
+"rows": [
+{
+"image": "cats",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7873,
+"dino": 0.4465,
+"mse": 0.1244
+},
+{
+"image": "cats",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7637,
+"dino": 0.2849,
+"mse": 0.1021
+},
+{
+"image": "cats",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8189,
+"dino": 0.3619,
+"mse": 0.1011
+},
+{
+"image": "cats",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8049,
+"dino": 0.4264,
+"mse": 0.126
+},
+{
+"image": "cats",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7228,
+"dino": 0.4949,
+"mse": 0.1215
+},
+{
+"image": "cats",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8363,
+"dino": 0.4547,
+"mse": 0.101
+},
+{
+"image": "cats",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7833,
+"dino": 0.3911,
+"mse": 0.1301
+},
+{
+"image": "cats",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7509,
+"dino": 0.5334,
+"mse": 0.1316
+},
+{
+"image": "cats",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8427,
+"dino": 0.4065,
+"mse": 0.1109
+},
+{
+"image": "cats",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8322,
+"dino": 0.4412,
+"mse": 0.1341
+},
+{
+"image": "cats",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7969,
+"dino": 0.4683,
+"mse": 0.1157
+},
+{
+"image": "cats",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8536,
+"dino": 0.5187,
+"mse": 0.1001
+},
+{
+"image": "cats",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8311,
+"dino": 0.4363,
+"mse": 0.1428
+},
+{
+"image": "cats",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7861,
+"dino": 0.4088,
+"mse": 0.1169
+},
+{
+"image": "cats",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8552,
+"dino": 0.4592,
+"mse": 0.1079
+},
+{
+"image": "cats",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7914,
+"dino": 0.2133,
+"mse": 0.1325
+},
+{
+"image": "cats",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.8109,
+"dino": 0.4183,
+"mse": 0.1163
+},
+{
+"image": "cats",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8302,
+"dino": 0.4271,
+"mse": 0.1166
+},
+{
+"image": "cats",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.8075,
+"dino": 0.4169,
+"mse": 0.1203
+},
+{
+"image": "cats",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7804,
+"dino": 0.3666,
+"mse": 0.1024
+},
+{
+"image": "cats",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.8284,
+"dino": 0.419,
+"mse": 0.1015
+},
+{
+"image": "living_room",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7853,
+"dino": 0.4524,
+"mse": 0.0655
+},
+{
+"image": "living_room",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7501,
+"dino": 0.4267,
+"mse": 0.0832
+},
+{
+"image": "living_room",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7503,
+"dino": 0.4074,
+"mse": 0.0735
+},
+{
+"image": "living_room",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8026,
+"dino": 0.291,
+"mse": 0.0455
+},
+{
+"image": "living_room",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7323,
+"dino": 0.2686,
+"mse": 0.0625
+},
+{
+"image": "living_room",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7643,
+"dino": 0.2396,
+"mse": 0.0676
+},
+{
+"image": "living_room",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8217,
+"dino": 0.4905,
+"mse": 0.0719
+},
+{
+"image": "living_room",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7822,
+"dino": 0.4513,
+"mse": 0.0762
+},
+{
+"image": "living_room",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7947,
+"dino": 0.406,
+"mse": 0.0788
+},
+{
+"image": "living_room",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8039,
+"dino": 0.459,
+"mse": 0.0734
+},
+{
+"image": "living_room",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7864,
+"dino": 0.4353,
+"mse": 0.0755
+},
+{
+"image": "living_room",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.802,
+"dino": 0.4999,
+"mse": 0.0789
+},
+{
+"image": "living_room",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8315,
+"dino": 0.4913,
+"mse": 0.0725
+},
+{
+"image": "living_room",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7946,
+"dino": 0.4531,
+"mse": 0.0746
+},
+{
+"image": "living_room",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7819,
+"dino": 0.5386,
+"mse": 0.0798
+},
+{
+"image": "living_room",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7741,
+"dino": 0.5145,
+"mse": 0.0734
+},
+{
+"image": "living_room",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7765,
+"dino": 0.4911,
+"mse": 0.0784
+},
+{
+"image": "living_room",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7874,
+"dino": 0.4585,
+"mse": 0.0744
+},
+{
+"image": "living_room",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7425,
+"dino": 0.2755,
+"mse": 0.0817
+},
+{
+"image": "living_room",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6152,
+"dino": 0.2275,
+"mse": 0.0926
+},
+{
+"image": "living_room",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7422,
+"dino": 0.2196,
+"mse": 0.0844
+},
+{
+"image": "skier",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8605,
+"dino": 0.8178,
+"mse": 0.179
+},
+{
+"image": "skier",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8834,
+"dino": 0.7682,
+"mse": 0.1852
+},
+{
+"image": "skier",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8765,
+"dino": 0.7438,
+"mse": 0.154
+},
+{
+"image": "skier",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.847,
+"dino": 0.8162,
+"mse": 0.1741
+},
+{
+"image": "skier",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8839,
+"dino": 0.7468,
+"mse": 0.184
+},
+{
+"image": "skier",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8748,
+"dino": 0.7598,
+"mse": 0.1596
+},
+{
+"image": "skier",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8718,
+"dino": 0.8367,
+"mse": 0.1397
+},
+{
+"image": "skier",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8687,
+"dino": 0.8136,
+"mse": 0.1741
+},
+{
+"image": "skier",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9005,
+"dino": 0.7452,
+"mse": 0.1326
+},
+{
+"image": "skier",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8574,
+"dino": 0.8361,
+"mse": 0.1351
+},
+{
+"image": "skier",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8881,
+"dino": 0.8043,
+"mse": 0.1588
+},
+{
+"image": "skier",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8879,
+"dino": 0.7645,
+"mse": 0.1274
+},
+{
+"image": "skier",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8717,
+"dino": 0.8132,
+"mse": 0.2033
+},
+{
+"image": "skier",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8787,
+"dino": 0.7987,
+"mse": 0.1972
+},
+{
+"image": "skier",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.856,
+"dino": 0.7708,
+"mse": 0.1629
+},
+{
+"image": "skier",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.8573,
+"dino": 0.7973,
+"mse": 0.1581
+},
+{
+"image": "skier",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.8613,
+"dino": 0.8075,
+"mse": 0.1737
+},
+{
+"image": "skier",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8568,
+"dino": 0.7103,
+"mse": 0.126
+},
+{
+"image": "skier",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.8488,
+"dino": 0.8035,
+"mse": 0.2098
+},
+{
+"image": "skier",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.793,
+"dino": 0.7525,
+"mse": 0.2141
+},
+{
+"image": "skier",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.8458,
+"dino": 0.7086,
+"mse": 0.1559
+},
+{
+"image": "tennis_kids",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.633,
+"dino": 0.4032,
+"mse": 0.148
+},
+{
+"image": "tennis_kids",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6633,
+"dino": 0.5165,
+"mse": 0.1346
+},
+{
+"image": "tennis_kids",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5469,
+"dino": 0.6509,
+"mse": 0.1252
+},
+{
+"image": "tennis_kids",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6731,
+"dino": 0.4253,
+"mse": 0.144
+},
+{
+"image": "tennis_kids",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6866,
+"dino": 0.5966,
+"mse": 0.1294
+},
+{
+"image": "tennis_kids",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.655,
+"dino": 0.6868,
+"mse": 0.1249
+},
+{
+"image": "tennis_kids",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6209,
+"dino": 0.5155,
+"mse": 0.1559
+},
+{
+"image": "tennis_kids",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6006,
+"dino": 0.5249,
+"mse": 0.1434
+},
+{
+"image": "tennis_kids",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5879,
+"dino": 0.6785,
+"mse": 0.1234
+},
+{
+"image": "tennis_kids",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.598,
+"dino": 0.5811,
+"mse": 0.1597
+},
+{
+"image": "tennis_kids",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6322,
+"dino": 0.6787,
+"mse": 0.1369
+},
+{
+"image": "tennis_kids",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.588,
+"dino": 0.7281,
+"mse": 0.1247
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.698,
+"dino": 0.5518,
+"mse": 0.156
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6603,
+"dino": 0.6121,
+"mse": 0.1518
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6681,
+"dino": 0.7534,
+"mse": 0.1315
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6873,
+"dino": 0.6705,
+"mse": 0.1638
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7057,
+"dino": 0.5847,
+"mse": 0.1379
+},
+{
+"image": "tennis_kids",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7581,
+"dino": 0.6981,
+"mse": 0.1292
+},
+{
+"image": "tennis_kids",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.4281,
+"dino": 0.1112,
+"mse": 0.1417
+},
+{
+"image": "tennis_kids",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.4136,
+"dino": 0.0939,
+"mse": 0.1192
+},
+{
+"image": "tennis_kids",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.3579,
+"dino": 0.11,
+"mse": 0.123
+},
+{
+"image": "bear",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.9286,
+"dino": 0.8451,
+"mse": 0.1365
+},
+{
+"image": "bear",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.9297,
+"dino": 0.8425,
+"mse": 0.1517
+},
+{
+"image": "bear",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9329,
+"dino": 0.8307,
+"mse": 0.1398
+},
+{
+"image": "bear",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.9301,
+"dino": 0.8348,
+"mse": 0.1381
+},
+{
+"image": "bear",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.9263,
+"dino": 0.8446,
+"mse": 0.1563
+},
+{
+"image": "bear",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9335,
+"dino": 0.8406,
+"mse": 0.1378
+},
+{
+"image": "bear",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.9339,
+"dino": 0.8584,
+"mse": 0.1228
+},
+{
+"image": "bear",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.9528,
+"dino": 0.8697,
+"mse": 0.1261
+},
+{
+"image": "bear",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.942,
+"dino": 0.864,
+"mse": 0.1253
+},
+{
+"image": "bear",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.935,
+"dino": 0.8665,
+"mse": 0.1215
+},
+{
+"image": "bear",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.9513,
+"dino": 0.8693,
+"mse": 0.1241
+},
+{
+"image": "bear",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9339,
+"dino": 0.8108,
+"mse": 0.1252
+},
+{
+"image": "bear",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.9488,
+"dino": 0.8706,
+"mse": 0.1296
+},
+{
+"image": "bear",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.9485,
+"dino": 0.8695,
+"mse": 0.1267
+},
+{
+"image": "bear",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.9516,
+"dino": 0.8729,
+"mse": 0.1247
+},
+{
+"image": "bear",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.9227,
+"dino": 0.8659,
+"mse": 0.136
+},
+{
+"image": "bear",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.9436,
+"dino": 0.8546,
+"mse": 0.1261
+},
+{
+"image": "bear",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9395,
+"dino": 0.8429,
+"mse": 0.1254
+},
+{
+"image": "bear",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.9375,
+"dino": 0.8769,
+"mse": 0.1262
+},
+{
+"image": "bear",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.9408,
+"dino": 0.8552,
+"mse": 0.1219
+},
+{
+"image": "bear",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.9426,
+"dino": 0.8621,
+"mse": 0.1244
+},
+{
+"image": "bear",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.9216,
+"dino": 0.8312,
+"mse": 0.1485
+},
+{
+"image": "bear",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.9083,
+"dino": 0.8155,
+"mse": 0.1616
+},
+{
+"image": "bear",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.9319,
+"dino": 0.8487,
+"mse": 0.1404
+},
+{
+"image": "stop_sign",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6028,
+"dino": 0.4211,
+"mse": 0.1536
+},
+{
+"image": "stop_sign",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5314,
+"dino": 0.4406,
+"mse": 0.1472
+},
+{
+"image": "stop_sign",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5993,
+"dino": 0.3595,
+"mse": 0.1353
+},
+{
+"image": "stop_sign",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6341,
+"dino": 0.4866,
+"mse": 0.1178
+},
+{
+"image": "stop_sign",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7066,
+"dino": 0.4547,
+"mse": 0.1377
+},
+{
+"image": "stop_sign",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6096,
+"dino": 0.4086,
+"mse": 0.1271
+},
+{
+"image": "stop_sign",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5611,
+"dino": 0.4363,
+"mse": 0.1367
+},
+{
+"image": "stop_sign",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6558,
+"dino": 0.4356,
+"mse": 0.134
+},
+{
+"image": "stop_sign",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5708,
+"dino": 0.4024,
+"mse": 0.1301
+},
+{
+"image": "stop_sign",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5327,
+"dino": 0.5064,
+"mse": 0.1365
+},
+{
+"image": "stop_sign",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6677,
+"dino": 0.4683,
+"mse": 0.1357
+},
+{
+"image": "stop_sign",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.4999,
+"dino": 0.3866,
+"mse": 0.1338
+},
+{
+"image": "stop_sign",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5524,
+"dino": 0.4906,
+"mse": 0.1378
+},
+{
+"image": "stop_sign",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6212,
+"dino": 0.4522,
+"mse": 0.139
+},
+{
+"image": "stop_sign",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5147,
+"dino": 0.5491,
+"mse": 0.121
+},
+{
+"image": "stop_sign",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.4934,
+"dino": 0.2574,
+"mse": 0.1155
+},
+{
+"image": "stop_sign",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.6683,
+"dino": 0.3164,
+"mse": 0.1164
+},
+{
+"image": "stop_sign",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.474,
+"dino": 0.1837,
+"mse": 0.1295
+},
+{
+"image": "stop_sign",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.633,
+"dino": 0.3736,
+"mse": 0.1224
+},
+{
+"image": "stop_sign",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.5325,
+"dino": 0.4139,
+"mse": 0.1172
+},
+{
+"image": "stop_sign",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.533,
+"dino": 0.3906,
+"mse": 0.1296
+},
+{
+"image": "365642",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7098,
+"dino": 0.4403,
+"mse": 0.0521
+},
+{
+"image": "365642",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6834,
+"dino": 0.3176,
+"mse": 0.03
+},
+{
+"image": "365642",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6794,
+"dino": 0.3471,
+"mse": 0.0342
+},
+{
+"image": "365642",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6397,
+"dino": 0.4567,
+"mse": 0.0671
+},
+{
+"image": "365642",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.66,
+"dino": 0.3376,
+"mse": 0.0384
+},
+{
+"image": "365642",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6572,
+"dino": 0.2822,
+"mse": 0.0488
+},
+{
+"image": "365642",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6929,
+"dino": 0.4687,
+"mse": 0.1017
+},
+{
+"image": "365642",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7739,
+"dino": 0.3864,
+"mse": 0.0545
+},
+{
+"image": "365642",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7425,
+"dino": 0.4112,
+"mse": 0.0717
+},
+{
+"image": "365642",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7216,
+"dino": 0.534,
+"mse": 0.0864
+},
+{
+"image": "365642",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7792,
+"dino": 0.4909,
+"mse": 0.0656
+},
+{
+"image": "365642",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7193,
+"dino": 0.5197,
+"mse": 0.0931
+},
+{
+"image": "365642",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7201,
+"dino": 0.4422,
+"mse": 0.0841
+},
+{
+"image": "365642",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7489,
+"dino": 0.4592,
+"mse": 0.056
+},
+{
+"image": "365642",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7777,
+"dino": 0.4391,
+"mse": 0.0965
+},
+{
+"image": "365642",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.764,
+"dino": 0.3781,
+"mse": 0.1069
+},
+{
+"image": "365642",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7294,
+"dino": 0.358,
+"mse": 0.0732
+},
+{
+"image": "365642",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.6816,
+"dino": 0.3773,
+"mse": 0.1237
+},
+{
+"image": "365642",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.64,
+"dino": 0.5018,
+"mse": 0.1607
+},
+{
+"image": "365642",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6059,
+"dino": 0.4399,
+"mse": 0.1418
+},
+{
+"image": "365642",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6539,
+"dino": 0.5484,
+"mse": 0.1361
+},
+{
+"image": "399764",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7794,
+"dino": 0.5905,
+"mse": 0.1273
+},
+{
+"image": "399764",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7346,
+"dino": 0.5997,
+"mse": 0.1274
+},
+{
+"image": "399764",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7384,
+"dino": 0.5614,
+"mse": 0.123
+},
+{
+"image": "399764",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7573,
+"dino": 0.6179,
+"mse": 0.1378
+},
+{
+"image": "399764",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6939,
+"dino": 0.5252,
+"mse": 0.1358
+},
+{
+"image": "399764",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7303,
+"dino": 0.5782,
+"mse": 0.1259
+},
+{
+"image": "399764",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7077,
+"dino": 0.5965,
+"mse": 0.1556
+},
+{
+"image": "399764",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.696,
+"dino": 0.5029,
+"mse": 0.1386
+},
+{
+"image": "399764",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6979,
+"dino": 0.5488,
+"mse": 0.129
+},
+{
+"image": "399764",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7607,
+"dino": 0.6329,
+"mse": 0.1529
+},
+{
+"image": "399764",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7193,
+"dino": 0.5867,
+"mse": 0.127
+},
+{
+"image": "399764",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7172,
+"dino": 0.6514,
+"mse": 0.1293
+},
+{
+"image": "399764",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7305,
+"dino": 0.5719,
+"mse": 0.1284
+},
+{
+"image": "399764",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7263,
+"dino": 0.6123,
+"mse": 0.1283
+},
+{
+"image": "399764",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7196,
+"dino": 0.6197,
+"mse": 0.1278
+},
+{
+"image": "399764",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7546,
+"dino": 0.5743,
+"mse": 0.1296
+},
+{
+"image": "399764",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.725,
+"dino": 0.6648,
+"mse": 0.122
+},
+{
+"image": "399764",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7486,
+"dino": 0.5601,
+"mse": 0.1196
+},
+{
+"image": "399764",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.6656,
+"dino": 0.3844,
+"mse": 0.1323
+},
+{
+"image": "399764",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6989,
+"dino": 0.3803,
+"mse": 0.1369
+},
+{
+"image": "399764",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6856,
+"dino": 0.4745,
+"mse": 0.1259
+},
+{
+"image": "36660",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8246,
+"dino": 0.4767,
+"mse": 0.0952
+},
+{
+"image": "36660",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7768,
+"dino": 0.4339,
+"mse": 0.087
+},
+{
+"image": "36660",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7673,
+"dino": 0.432,
+"mse": 0.0837
+},
+{
+"image": "36660",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7763,
+"dino": 0.5757,
+"mse": 0.0986
+},
+{
+"image": "36660",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.768,
+"dino": 0.4529,
+"mse": 0.0897
+},
+{
+"image": "36660",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7574,
+"dino": 0.4168,
+"mse": 0.0838
+},
+{
+"image": "36660",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7831,
+"dino": 0.507,
+"mse": 0.121
+},
+{
+"image": "36660",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7493,
+"dino": 0.4864,
+"mse": 0.0999
+},
+{
+"image": "36660",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7883,
+"dino": 0.4709,
+"mse": 0.0852
+},
+{
+"image": "36660",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7535,
+"dino": 0.5799,
+"mse": 0.1184
+},
+{
+"image": "36660",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7612,
+"dino": 0.4889,
+"mse": 0.1041
+},
+{
+"image": "36660",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.779,
+"dino": 0.5033,
+"mse": 0.087
+},
+{
+"image": "36660",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.757,
+"dino": 0.5709,
+"mse": 0.123
+},
+{
+"image": "36660",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.7516,
+"dino": 0.5,
+"mse": 0.1089
+},
+{
+"image": "36660",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.8092,
+"dino": 0.4914,
+"mse": 0.0864
+},
+{
+"image": "36660",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8085,
+"dino": 0.5217,
+"mse": 0.0965
+},
+{
+"image": "36660",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7506,
+"dino": 0.4207,
+"mse": 0.0873
+},
+{
+"image": "36660",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7699,
+"dino": 0.4657,
+"mse": 0.0754
+},
+{
+"image": "36660",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7805,
+"dino": 0.2841,
+"mse": 0.0936
+},
+{
+"image": "36660",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7379,
+"dino": 0.4097,
+"mse": 0.0784
+},
+{
+"image": "36660",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8176,
+"dino": 0.4279,
+"mse": 0.0647
+},
+{
+"image": "36660",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7229,
+"dino": 0.3419,
+"mse": 0.1146
+},
+{
+"image": "36660",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.744,
+"dino": 0.4745,
+"mse": 0.0963
+},
+{
+"image": "36660",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7636,
+"dino": 0.321,
+"mse": 0.0998
+},
+{
+"image": "244411",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7743,
+"dino": 0.4832,
+"mse": 0.0979
+},
+{
+"image": "244411",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.826,
+"dino": 0.6461,
+"mse": 0.0945
+},
+{
+"image": "244411",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8095,
+"dino": 0.7586,
+"mse": 0.0762
+},
+{
+"image": "244411",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7693,
+"dino": 0.5863,
+"mse": 0.1118
+},
+{
+"image": "244411",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7805,
+"dino": 0.6755,
+"mse": 0.0846
+},
+{
+"image": "244411",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.843,
+"dino": 0.7298,
+"mse": 0.0841
+},
+{
+"image": "244411",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.777,
+"dino": 0.5629,
+"mse": 0.1088
+},
+{
+"image": "244411",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8052,
+"dino": 0.7206,
+"mse": 0.0902
+},
+{
+"image": "244411",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8226,
+"dino": 0.7611,
+"mse": 0.0867
+},
+{
+"image": "244411",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7775,
+"dino": 0.6583,
+"mse": 0.1058
+},
+{
+"image": "244411",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7865,
+"dino": 0.6904,
+"mse": 0.0832
+},
+{
+"image": "244411",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8182,
+"dino": 0.7599,
+"mse": 0.0777
+},
+{
+"image": "244411",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7953,
+"dino": 0.6129,
+"mse": 0.1231
+},
+{
+"image": "244411",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7996,
+"dino": 0.7147,
+"mse": 0.0928
+},
+{
+"image": "244411",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8275,
+"dino": 0.7414,
+"mse": 0.087
+},
+{
+"image": "244411",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7748,
+"dino": 0.5925,
+"mse": 0.1142
+},
+{
+"image": "244411",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.8132,
+"dino": 0.6408,
+"mse": 0.0985
+},
+{
+"image": "244411",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7969,
+"dino": 0.6862,
+"mse": 0.0844
+},
+{
+"image": "244411",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.8393,
+"dino": 0.5678,
+"mse": 0.0843
+},
+{
+"image": "244411",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.8099,
+"dino": 0.6275,
+"mse": 0.0902
+},
+{
+"image": "244411",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.8055,
+"dino": 0.7356,
+"mse": 0.0743
+},
+{
+"image": "484351",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5746,
+"dino": 0.5676,
+"mse": 0.132
+},
+{
+"image": "484351",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5173,
+"dino": 0.3778,
+"mse": 0.1439
+},
+{
+"image": "484351",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.542,
+"dino": 0.4166,
+"mse": 0.1521
+},
+{
+"image": "484351",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.4261,
+"dino": 0.2999,
+"mse": 0.134
+},
+{
+"image": "484351",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5406,
+"dino": 0.3674,
+"mse": 0.1333
+},
+{
+"image": "484351",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.4811,
+"dino": 0.3196,
+"mse": 0.1374
+},
+{
+"image": "484351",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7069,
+"dino": 0.6855,
+"mse": 0.1331
+},
+{
+"image": "484351",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6585,
+"dino": 0.6092,
+"mse": 0.1481
+},
+{
+"image": "484351",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6705,
+"dino": 0.6434,
+"mse": 0.135
+},
+{
+"image": "484351",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6831,
+"dino": 0.7061,
+"mse": 0.1383
+},
+{
+"image": "484351",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6594,
+"dino": 0.559,
+"mse": 0.1502
+},
+{
+"image": "484351",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6764,
+"dino": 0.5774,
+"mse": 0.141
+},
+{
+"image": "484351",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5896,
+"dino": 0.6123,
+"mse": 0.145
+},
+{
+"image": "484351",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5765,
+"dino": 0.6282,
+"mse": 0.1369
+},
+{
+"image": "484351",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.585,
+"dino": 0.6423,
+"mse": 0.1469
+},
+{
+"image": "484351",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6658,
+"dino": 0.6273,
+"mse": 0.1366
+},
+{
+"image": "484351",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.6832,
+"dino": 0.6469,
+"mse": 0.1433
+},
+{
+"image": "484351",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.6468,
+"dino": 0.6049,
+"mse": 0.1517
+},
+{
+"image": "484351",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.4703,
+"dino": 0.4885,
+"mse": 0.1593
+},
+{
+"image": "484351",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.4694,
+"dino": 0.4249,
+"mse": 0.1549
+},
+{
+"image": "484351",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.5224,
+"dino": 0.5229,
+"mse": 0.1512
+},
+{
+"image": "461275",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7327,
+"dino": 0.3301,
+"mse": 0.1504
+},
+{
+"image": "461275",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7413,
+"dino": 0.1922,
+"mse": 0.1429
+},
+{
+"image": "461275",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7076,
+"dino": 0.4027,
+"mse": 0.1391
+},
+{
+"image": "461275",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7272,
+"dino": 0.4059,
+"mse": 0.1696
+},
+{
+"image": "461275",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7419,
+"dino": 0.2744,
+"mse": 0.1397
+},
+{
+"image": "461275",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6927,
+"dino": 0.311,
+"mse": 0.13
+},
+{
+"image": "461275",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6919,
+"dino": 0.3301,
+"mse": 0.1928
+},
+{
+"image": "461275",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7034,
+"dino": 0.3031,
+"mse": 0.1651
+},
+{
+"image": "461275",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.706,
+"dino": 0.4397,
+"mse": 0.1241
+},
+{
+"image": "461275",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.669,
+"dino": 0.3426,
+"mse": 0.1638
+},
+{
+"image": "461275",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7186,
+"dino": 0.2039,
+"mse": 0.1343
+},
+{
+"image": "461275",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.722,
+"dino": 0.3799,
+"mse": 0.1432
+},
+{
+"image": "461275",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6622,
+"dino": 0.3814,
+"mse": 0.1787
+},
+{
+"image": "461275",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.736,
+"dino": 0.4207,
+"mse": 0.1544
+},
+{
+"image": "461275",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7002,
+"dino": 0.4753,
+"mse": 0.1254
+},
+{
+"image": "461275",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6642,
+"dino": 0.2576,
+"mse": 0.1637
+},
+{
+"image": "461275",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.6594,
+"dino": 0.1761,
+"mse": 0.1444
+},
+{
+"image": "461275",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7037,
+"dino": 0.1851,
+"mse": 0.1361
+},
+{
+"image": "461275",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.6597,
+"dino": 0.0938,
+"mse": 0.1966
+},
+{
+"image": "461275",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6533,
+"dino": 0.0927,
+"mse": 0.1498
+},
+{
+"image": "461275",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6399,
+"dino": 0.0714,
+"mse": 0.17
+},
+{
+"image": "383621",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6867,
+"dino": 0.3684,
+"mse": 0.0508
+},
+{
+"image": "383621",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7036,
+"dino": 0.251,
+"mse": 0.0532
+},
+{
+"image": "383621",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7468,
+"dino": 0.1873,
+"mse": 0.0397
+},
+{
+"image": "383621",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7773,
+"dino": 0.2989,
+"mse": 0.036
+},
+{
+"image": "383621",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6986,
+"dino": 0.2363,
+"mse": 0.0282
+},
+{
+"image": "383621",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7563,
+"dino": 0.0345,
+"mse": 0.0197
+},
+{
+"image": "383621",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7678,
+"dino": 0.2387,
+"mse": 0.0278
+},
+{
+"image": "383621",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7578,
+"dino": 0.2757,
+"mse": 0.0271
+},
+{
+"image": "383621",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7507,
+"dino": 0.2705,
+"mse": 0.019
+},
+{
+"image": "383621",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7611,
+"dino": 0.3237,
+"mse": 0.028
+},
+{
+"image": "383621",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7939,
+"dino": 0.2057,
+"mse": 0.027
+},
+{
+"image": "383621",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7859,
+"dino": 0.3415,
+"mse": 0.018
+},
+{
+"image": "383621",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7877,
+"dino": 0.1447,
+"mse": 0.0347
+},
+{
+"image": "383621",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7511,
+"dino": 0.1032,
+"mse": 0.0258
+},
+{
+"image": "383621",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6776,
+"dino": 0.0922,
+"mse": 0.0247
+},
+{
+"image": "383621",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.5671,
+"dino": 0.0536,
+"mse": 0.0549
+},
+{
+"image": "383621",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.6334,
+"dino": 0.2094,
+"mse": 0.0384
+},
+{
+"image": "383621",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.5855,
+"dino": 0.0936,
+"mse": 0.0397
+},
+{
+"image": "383621",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7163,
+"dino": 0.1741,
+"mse": 0.0413
+},
+{
+"image": "383621",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7377,
+"dino": 0.3242,
+"mse": 0.0287
+},
+{
+"image": "383621",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7549,
+"dino": 0.2645,
+"mse": 0.0211
+},
+{
+"image": "288882",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8243,
+"dino": 0.6593,
+"mse": 0.1007
+},
+{
+"image": "288882",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8366,
+"dino": 0.632,
+"mse": 0.0917
+},
+{
+"image": "288882",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8526,
+"dino": 0.7399,
+"mse": 0.0828
+},
+{
+"image": "288882",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8636,
+"dino": 0.6905,
+"mse": 0.0887
+},
+{
+"image": "288882",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8314,
+"dino": 0.6151,
+"mse": 0.0932
+},
+{
+"image": "288882",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8414,
+"dino": 0.6456,
+"mse": 0.0854
+},
+{
+"image": "288882",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8424,
+"dino": 0.7008,
+"mse": 0.1011
+},
+{
+"image": "288882",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.847,
+"dino": 0.6593,
+"mse": 0.0936
+},
+{
+"image": "288882",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8701,
+"dino": 0.7245,
+"mse": 0.0965
+},
+{
+"image": "288882",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8062,
+"dino": 0.6425,
+"mse": 0.1155
+},
+{
+"image": "288882",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8533,
+"dino": 0.5649,
+"mse": 0.0901
+},
+{
+"image": "288882",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8389,
+"dino": 0.5599,
+"mse": 0.103
+},
+{
+"image": "288882",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8192,
+"dino": 0.6151,
+"mse": 0.1168
+},
+{
+"image": "288882",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.826,
+"dino": 0.5616,
+"mse": 0.0929
+},
+{
+"image": "288882",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8195,
+"dino": 0.5774,
+"mse": 0.1058
+},
+{
+"image": "288882",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.8609,
+"dino": 0.591,
+"mse": 0.0971
+},
+{
+"image": "288882",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.84,
+"dino": 0.5958,
+"mse": 0.1059
+},
+{
+"image": "288882",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8505,
+"dino": 0.6006,
+"mse": 0.0944
+},
+{
+"image": "288882",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.8337,
+"dino": 0.5818,
+"mse": 0.1109
+},
+{
+"image": "288882",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.8491,
+"dino": 0.6469,
+"mse": 0.0941
+},
+{
+"image": "288882",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.8153,
+"dino": 0.64,
+"mse": 0.0878
+},
+{
+"image": "453981",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7548,
+"dino": 0.4553,
+"mse": 0.1309
+},
+{
+"image": "453981",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7457,
+"dino": 0.4194,
+"mse": 0.1127
+},
+{
+"image": "453981",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7722,
+"dino": 0.4736,
+"mse": 0.1137
+},
+{
+"image": "453981",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7807,
+"dino": 0.4466,
+"mse": 0.1355
+},
+{
+"image": "453981",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7743,
+"dino": 0.4383,
+"mse": 0.1221
+},
+{
+"image": "453981",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7828,
+"dino": 0.5037,
+"mse": 0.1156
+},
+{
+"image": "453981",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.776,
+"dino": 0.4452,
+"mse": 0.1265
+},
+{
+"image": "453981",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7628,
+"dino": 0.5056,
+"mse": 0.1337
+},
+{
+"image": "453981",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7758,
+"dino": 0.4531,
+"mse": 0.1185
+},
+{
+"image": "453981",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7582,
+"dino": 0.4527,
+"mse": 0.1223
+},
+{
+"image": "453981",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7837,
+"dino": 0.4958,
+"mse": 0.1255
+},
+{
+"image": "453981",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7842,
+"dino": 0.4836,
+"mse": 0.1179
+},
+{
+"image": "453981",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7767,
+"dino": 0.4474,
+"mse": 0.1138
+},
+{
+"image": "453981",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7651,
+"dino": 0.4327,
+"mse": 0.1263
+},
+{
+"image": "453981",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7815,
+"dino": 0.44,
+"mse": 0.1114
+},
+{
+"image": "453981",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.774,
+"dino": 0.4327,
+"mse": 0.1146
+},
+{
+"image": "453981",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7662,
+"dino": 0.4212,
+"mse": 0.1122
+},
+{
+"image": "453981",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7796,
+"dino": 0.4678,
+"mse": 0.1031
+},
+{
+"image": "453981",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7931,
+"dino": 0.2427,
+"mse": 0.1221
+},
+{
+"image": "453981",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.802,
+"dino": 0.2734,
+"mse": 0.1009
+},
+{
+"image": "453981",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.8155,
+"dino": 0.1818,
+"mse": 0.0893
+},
+{
+"image": "341469",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5513,
+"dino": 0.191,
+"mse": 0.1504
+},
+{
+"image": "341469",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6009,
+"dino": 0.1705,
+"mse": 0.1643
+},
+{
+"image": "341469",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5588,
+"dino": 0.3228,
+"mse": 0.1649
+},
+{
+"image": "341469",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6539,
+"dino": 0.3735,
+"mse": 0.1382
+},
+{
+"image": "341469",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5109,
+"dino": 0.4016,
+"mse": 0.1831
+},
+{
+"image": "341469",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5647,
+"dino": 0.3496,
+"mse": 0.1794
+},
+{
+"image": "341469",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5546,
+"dino": 0.5424,
+"mse": 0.1495
+},
+{
+"image": "341469",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5976,
+"dino": 0.3358,
+"mse": 0.1804
+},
+{
+"image": "341469",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6074,
+"dino": 0.4303,
+"mse": 0.1787
+},
+{
+"image": "341469",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.533,
+"dino": 0.3519,
+"mse": 0.1628
+},
+{
+"image": "341469",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.4955,
+"dino": 0.2997,
+"mse": 0.1835
+},
+{
+"image": "341469",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5519,
+"dino": 0.3682,
+"mse": 0.1833
+},
+{
+"image": "341469",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.5332,
+"dino": 0.4195,
+"mse": 0.1552
+},
+{
+"image": "341469",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.5673,
+"dino": 0.3031,
+"mse": 0.1804
+},
+{
+"image": "341469",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.5145,
+"dino": 0.2691,
+"mse": 0.1732
+},
+{
+"image": "341469",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6748,
+"dino": 0.6409,
+"mse": 0.1537
+},
+{
+"image": "341469",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6082,
+"dino": 0.5624,
+"mse": 0.1588
+},
+{
+"image": "341469",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6509,
+"dino": 0.6253,
+"mse": 0.1539
+},
+{
+"image": "341469",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.5752,
+"dino": 0.2066,
+"mse": 0.1686
+},
+{
+"image": "341469",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.5285,
+"dino": 0.2233,
+"mse": 0.1871
+},
+{
+"image": "341469",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.6106,
+"dino": 0.2048,
+"mse": 0.1782
+},
+{
+"image": "341469",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.5121,
+"dino": 0.4965,
+"mse": 0.1479
+},
+{
+"image": "341469",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.5718,
+"dino": 0.5461,
+"mse": 0.1445
+},
+{
+"image": "341469",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.624,
+"dino": 0.5971,
+"mse": 0.1701
+},
+{
+"image": "557672",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7151,
+"dino": 0.4079,
+"mse": 0.1879
+},
+{
+"image": "557672",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.811,
+"dino": 0.5168,
+"mse": 0.1704
+},
+{
+"image": "557672",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7915,
+"dino": 0.5197,
+"mse": 0.2041
+},
+{
+"image": "557672",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6873,
+"dino": 0.433,
+"mse": 0.1749
+},
+{
+"image": "557672",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8382,
+"dino": 0.6191,
+"mse": 0.1514
+},
+{
+"image": "557672",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8215,
+"dino": 0.6279,
+"mse": 0.1948
+},
+{
+"image": "557672",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8191,
+"dino": 0.6666,
+"mse": 0.1847
+},
+{
+"image": "557672",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8575,
+"dino": 0.7336,
+"mse": 0.1642
+},
+{
+"image": "557672",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8082,
+"dino": 0.6573,
+"mse": 0.1907
+},
+{
+"image": "557672",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8406,
+"dino": 0.6103,
+"mse": 0.1857
+},
+{
+"image": "557672",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.845,
+"dino": 0.5957,
+"mse": 0.159
+},
+{
+"image": "557672",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7919,
+"dino": 0.6343,
+"mse": 0.2067
+},
+{
+"image": "557672",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.8108,
+"dino": 0.5266,
+"mse": 0.1775
+},
+{
+"image": "557672",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.8403,
+"dino": 0.6055,
+"mse": 0.1607
+},
+{
+"image": "557672",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.7917,
+"dino": 0.5876,
+"mse": 0.2044
+},
+{
+"image": "557672",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7656,
+"dino": 0.6563,
+"mse": 0.173
+},
+{
+"image": "557672",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.834,
+"dino": 0.3635,
+"mse": 0.1517
+},
+{
+"image": "557672",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8477,
+"dino": 0.6419,
+"mse": 0.1827
+},
+{
+"image": "557672",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7974,
+"dino": 0.5867,
+"mse": 0.1649
+},
+{
+"image": "557672",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.8365,
+"dino": 0.5551,
+"mse": 0.1664
+},
+{
+"image": "557672",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8064,
+"dino": 0.4868,
+"mse": 0.1747
+},
+{
+"image": "557672",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7626,
+"dino": 0.325,
+"mse": 0.1868
+},
+{
+"image": "557672",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7979,
+"dino": 0.21,
+"mse": 0.1892
+},
+{
+"image": "557672",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7615,
+"dino": 0.2198,
+"mse": 0.2035
+},
+{
+"image": "206027",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6442,
+"dino": 0.5959,
+"mse": 0.1781
+},
+{
+"image": "206027",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6337,
+"dino": 0.5563,
+"mse": 0.1947
+},
+{
+"image": "206027",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6353,
+"dino": 0.5857,
+"mse": 0.1876
+},
+{
+"image": "206027",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6609,
+"dino": 0.6094,
+"mse": 0.1526
+},
+{
+"image": "206027",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6478,
+"dino": 0.6207,
+"mse": 0.1462
+},
+{
+"image": "206027",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.644,
+"dino": 0.6136,
+"mse": 0.1606
+},
+{
+"image": "206027",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6641,
+"dino": 0.6609,
+"mse": 0.1595
+},
+{
+"image": "206027",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6526,
+"dino": 0.5555,
+"mse": 0.1533
+},
+{
+"image": "206027",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6644,
+"dino": 0.6352,
+"mse": 0.1594
+},
+{
+"image": "206027",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6463,
+"dino": 0.5934,
+"mse": 0.152
+},
+{
+"image": "206027",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6734,
+"dino": 0.5051,
+"mse": 0.1491
+},
+{
+"image": "206027",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6144,
+"dino": 0.5924,
+"mse": 0.179
+},
+{
+"image": "206027",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7047,
+"dino": 0.6303,
+"mse": 0.166
+},
+{
+"image": "206027",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6238,
+"dino": 0.5835,
+"mse": 0.1256
+},
+{
+"image": "206027",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6318,
+"dino": 0.5965,
+"mse": 0.1392
+},
+{
+"image": "206027",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6606,
+"dino": 0.6363,
+"mse": 0.1581
+},
+{
+"image": "206027",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.6171,
+"dino": 0.5117,
+"mse": 0.1351
+},
+{
+"image": "206027",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.639,
+"dino": 0.5974,
+"mse": 0.1504
+},
+{
+"image": "206027",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.6275,
+"dino": 0.5513,
+"mse": 0.1544
+},
+{
+"image": "206027",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6176,
+"dino": 0.6326,
+"mse": 0.1489
+},
+{
+"image": "206027",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.613,
+"dino": 0.6157,
+"mse": 0.1393
+},
+{
+"image": "477955",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.751,
+"dino": 0.1775,
+"mse": 0.1614
+},
+{
+"image": "477955",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7709,
+"dino": 0.2509,
+"mse": 0.1738
+},
+{
+"image": "477955",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8107,
+"dino": 0.3242,
+"mse": 0.1258
+},
+{
+"image": "477955",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6938,
+"dino": 0.2854,
+"mse": 0.1462
+},
+{
+"image": "477955",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6823,
+"dino": 0.2312,
+"mse": 0.1651
+},
+{
+"image": "477955",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6422,
+"dino": 0.3737,
+"mse": 0.137
+},
+{
+"image": "477955",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8056,
+"dino": 0.315,
+"mse": 0.1534
+},
+{
+"image": "477955",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7493,
+"dino": 0.3541,
+"mse": 0.1764
+},
+{
+"image": "477955",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8293,
+"dino": 0.4454,
+"mse": 0.1168
+},
+{
+"image": "477955",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8299,
+"dino": 0.3247,
+"mse": 0.1591
+},
+{
+"image": "477955",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7053,
+"dino": 0.3762,
+"mse": 0.2073
+},
+{
+"image": "477955",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7879,
+"dino": 0.2858,
+"mse": 0.1348
+},
+{
+"image": "477955",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7461,
+"dino": 0.278,
+"mse": 0.145
+},
+{
+"image": "477955",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8241,
+"dino": 0.3442,
+"mse": 0.183
+},
+{
+"image": "477955",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8107,
+"dino": 0.3676,
+"mse": 0.1124
+},
+{
+"image": "477955",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7932,
+"dino": 0.225,
+"mse": 0.1788
+},
+{
+"image": "477955",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7387,
+"dino": 0.1878,
+"mse": 0.2385
+},
+{
+"image": "477955",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.802,
+"dino": 0.4456,
+"mse": 0.1855
+},
+{
+"image": "477955",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7151,
+"dino": 0.3845,
+"mse": 0.1883
+},
+{
+"image": "477955",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.762,
+"dino": 0.3248,
+"mse": 0.1965
+},
+{
+"image": "477955",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7264,
+"dino": 0.3281,
+"mse": 0.1708
+},
+{
+"image": "134856",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7076,
+"dino": 0.4256,
+"mse": 0.0831
+},
+{
+"image": "134856",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5937,
+"dino": 0.4747,
+"mse": 0.113
+},
+{
+"image": "134856",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5949,
+"dino": 0.4474,
+"mse": 0.1016
+},
+{
+"image": "134856",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6645,
+"dino": 0.3154,
+"mse": 0.1209
+},
+{
+"image": "134856",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5749,
+"dino": 0.3845,
+"mse": 0.0846
+},
+{
+"image": "134856",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.61,
+"dino": 0.5544,
+"mse": 0.0998
+},
+{
+"image": "134856",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6794,
+"dino": 0.247,
+"mse": 0.0526
+},
+{
+"image": "134856",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6385,
+"dino": 0.4734,
+"mse": 0.0619
+},
+{
+"image": "134856",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6254,
+"dino": 0.4849,
+"mse": 0.0515
+},
+{
+"image": "134856",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6811,
+"dino": 0.3293,
+"mse": 0.0652
+},
+{
+"image": "134856",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6776,
+"dino": 0.4756,
+"mse": 0.0767
+},
+{
+"image": "134856",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6957,
+"dino": 0.5716,
+"mse": 0.0734
+},
+{
+"image": "134856",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7228,
+"dino": 0.4075,
+"mse": 0.0586
+},
+{
+"image": "134856",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6541,
+"dino": 0.4913,
+"mse": 0.0709
+},
+{
+"image": "134856",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7067,
+"dino": 0.6027,
+"mse": 0.0519
+},
+{
+"image": "134856",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6695,
+"dino": 0.2765,
+"mse": 0.0715
+},
+{
+"image": "134856",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.6211,
+"dino": 0.5402,
+"mse": 0.0712
+},
+{
+"image": "134856",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.6827,
+"dino": 0.5726,
+"mse": 0.0585
+},
+{
+"image": "134856",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.6432,
+"dino": 0.5767,
+"mse": 0.0882
+},
+{
+"image": "134856",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.5959,
+"dino": 0.4511,
+"mse": 0.0943
+},
+{
+"image": "134856",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6478,
+"dino": 0.5463,
+"mse": 0.0606
+},
+{
+"image": "267940",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7545,
+"dino": 0.5152,
+"mse": 0.1402
+},
+{
+"image": "267940",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8163,
+"dino": 0.5802,
+"mse": 0.1216
+},
+{
+"image": "267940",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7868,
+"dino": 0.5336,
+"mse": 0.1246
+},
+{
+"image": "267940",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7773,
+"dino": 0.4747,
+"mse": 0.1603
+},
+{
+"image": "267940",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8115,
+"dino": 0.621,
+"mse": 0.1298
+},
+{
+"image": "267940",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8021,
+"dino": 0.4917,
+"mse": 0.1091
+},
+{
+"image": "267940",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7786,
+"dino": 0.437,
+"mse": 0.1383
+},
+{
+"image": "267940",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.84,
+"dino": 0.6475,
+"mse": 0.119
+},
+{
+"image": "267940",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8145,
+"dino": 0.4656,
+"mse": 0.1047
+},
+{
+"image": "267940",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7688,
+"dino": 0.2677,
+"mse": 0.1179
+},
+{
+"image": "267940",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8337,
+"dino": 0.4273,
+"mse": 0.0976
+},
+{
+"image": "267940",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7927,
+"dino": 0.4995,
+"mse": 0.0991
+},
+{
+"image": "267940",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.773,
+"dino": 0.4157,
+"mse": 0.1221
+},
+{
+"image": "267940",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7955,
+"dino": 0.5654,
+"mse": 0.0847
+},
+{
+"image": "267940",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8136,
+"dino": 0.5759,
+"mse": 0.1002
+},
+{
+"image": "267940",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7322,
+"dino": 0.2005,
+"mse": 0.1311
+},
+{
+"image": "267940",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7367,
+"dino": 0.2379,
+"mse": 0.1074
+},
+{
+"image": "267940",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8031,
+"dino": 0.2214,
+"mse": 0.1154
+},
+{
+"image": "267940",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.5929,
+"dino": 0.1978,
+"mse": 0.1482
+},
+{
+"image": "267940",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.614,
+"dino": 0.3852,
+"mse": 0.1131
+},
+{
+"image": "267940",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6225,
+"dino": 0.4575,
+"mse": 0.0879
+},
+{
+"image": "135561",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6636,
+"dino": 0.4231,
+"mse": 0.1452
+},
+{
+"image": "135561",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6768,
+"dino": 0.4476,
+"mse": 0.1141
+},
+{
+"image": "135561",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6569,
+"dino": 0.4194,
+"mse": 0.1293
+},
+{
+"image": "135561",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7092,
+"dino": 0.376,
+"mse": 0.1455
+},
+{
+"image": "135561",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7056,
+"dino": 0.4797,
+"mse": 0.1189
+},
+{
+"image": "135561",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6708,
+"dino": 0.4359,
+"mse": 0.1334
+},
+{
+"image": "135561",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7124,
+"dino": 0.3005,
+"mse": 0.1368
+},
+{
+"image": "135561",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7364,
+"dino": 0.4264,
+"mse": 0.1159
+},
+{
+"image": "135561",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7327,
+"dino": 0.4086,
+"mse": 0.1482
+},
+{
+"image": "135561",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7216,
+"dino": 0.3658,
+"mse": 0.1247
+},
+{
+"image": "135561",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7564,
+"dino": 0.3833,
+"mse": 0.1092
+},
+{
+"image": "135561",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7194,
+"dino": 0.3544,
+"mse": 0.1321
+},
+{
+"image": "135561",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7651,
+"dino": 0.3415,
+"mse": 0.1336
+},
+{
+"image": "135561",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7472,
+"dino": 0.3116,
+"mse": 0.1013
+},
+{
+"image": "135561",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6883,
+"dino": 0.2647,
+"mse": 0.152
+},
+{
+"image": "135561",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6739,
+"dino": 0.4068,
+"mse": 0.1275
+},
+{
+"image": "135561",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7009,
+"dino": 0.2735,
+"mse": 0.1069
+},
+{
+"image": "135561",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.6838,
+"dino": 0.3715,
+"mse": 0.1308
+},
+{
+"image": "135561",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.6885,
+"dino": 0.3375,
+"mse": 0.1184
+},
+{
+"image": "135561",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7385,
+"dino": 0.2769,
+"mse": 0.0827
+},
+{
+"image": "135561",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6665,
+"dino": 0.2913,
+"mse": 0.1012
+},
+{
+"image": "91495",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7446,
+"dino": 0.6991,
+"mse": 0.1259
+},
+{
+"image": "91495",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7094,
+"dino": 0.7027,
+"mse": 0.1224
+},
+{
+"image": "91495",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7296,
+"dino": 0.7207,
+"mse": 0.1234
+},
+{
+"image": "91495",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7383,
+"dino": 0.7161,
+"mse": 0.1159
+},
+{
+"image": "91495",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7011,
+"dino": 0.7377,
+"mse": 0.1233
+},
+{
+"image": "91495",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7417,
+"dino": 0.7405,
+"mse": 0.1173
+},
+{
+"image": "91495",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7386,
+"dino": 0.7683,
+"mse": 0.1174
+},
+{
+"image": "91495",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7016,
+"dino": 0.791,
+"mse": 0.1409
+},
+{
+"image": "91495",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.78,
+"dino": 0.8,
+"mse": 0.1311
+},
+{
+"image": "91495",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7558,
+"dino": 0.787,
+"mse": 0.1107
+},
+{
+"image": "91495",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6923,
+"dino": 0.7967,
+"mse": 0.1383
+},
+{
+"image": "91495",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7265,
+"dino": 0.7517,
+"mse": 0.121
+},
+{
+"image": "91495",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.7596,
+"dino": 0.7887,
+"mse": 0.1127
+},
+{
+"image": "91495",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.6974,
+"dino": 0.7788,
+"mse": 0.1391
+},
+{
+"image": "91495",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.7629,
+"dino": 0.8009,
+"mse": 0.122
+},
+{
+"image": "91495",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7613,
+"dino": 0.6668,
+"mse": 0.1141
+},
+{
+"image": "91495",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7332,
+"dino": 0.8271,
+"mse": 0.1368
+},
+{
+"image": "91495",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6918,
+"dino": 0.818,
+"mse": 0.1203
+},
+{
+"image": "91495",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7558,
+"dino": 0.7246,
+"mse": 0.1226
+},
+{
+"image": "91495",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7296,
+"dino": 0.7981,
+"mse": 0.1497
+},
+{
+"image": "91495",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7831,
+"dino": 0.7701,
+"mse": 0.1163
+},
+{
+"image": "91495",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7128,
+"dino": 0.5966,
+"mse": 0.1314
+},
+{
+"image": "91495",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7384,
+"dino": 0.6868,
+"mse": 0.1203
+},
+{
+"image": "91495",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.5958,
+"dino": 0.5169,
+"mse": 0.119
+},
+{
+"image": "235784",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.9047,
+"dino": 0.5395,
+"mse": 0.0839
+},
+{
+"image": "235784",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8472,
+"dino": 0.5026,
+"mse": 0.0725
+},
+{
+"image": "235784",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.905,
+"dino": 0.5038,
+"mse": 0.0672
+},
+{
+"image": "235784",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8482,
+"dino": 0.5158,
+"mse": 0.1248
+},
+{
+"image": "235784",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8975,
+"dino": 0.491,
+"mse": 0.1262
+},
+{
+"image": "235784",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9272,
+"dino": 0.6368,
+"mse": 0.1069
+},
+{
+"image": "235784",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8253,
+"dino": 0.5323,
+"mse": 0.1489
+},
+{
+"image": "235784",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.9013,
+"dino": 0.4855,
+"mse": 0.1175
+},
+{
+"image": "235784",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9285,
+"dino": 0.6101,
+"mse": 0.0954
+},
+{
+"image": "235784",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8215,
+"dino": 0.498,
+"mse": 0.1262
+},
+{
+"image": "235784",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8955,
+"dino": 0.4951,
+"mse": 0.1264
+},
+{
+"image": "235784",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9107,
+"dino": 0.5705,
+"mse": 0.1018
+},
+{
+"image": "235784",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8385,
+"dino": 0.4934,
+"mse": 0.1045
+},
+{
+"image": "235784",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8939,
+"dino": 0.4636,
+"mse": 0.129
+},
+{
+"image": "235784",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.9201,
+"dino": 0.6403,
+"mse": 0.1037
+},
+{
+"image": "235784",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.8068,
+"dino": 0.3507,
+"mse": 0.0952
+},
+{
+"image": "235784",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.8889,
+"dino": 0.493,
+"mse": 0.0942
+},
+{
+"image": "235784",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8732,
+"dino": 0.4272,
+"mse": 0.0822
+},
+{
+"image": "235784",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7782,
+"dino": 0.4471,
+"mse": 0.143
+},
+{
+"image": "235784",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7917,
+"dino": 0.477,
+"mse": 0.1414
+},
+{
+"image": "235784",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.832,
+"dino": 0.5718,
+"mse": 0.1393
+},
+{
+"image": "506310",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6702,
+"dino": 0.235,
+"mse": 0.1469
+},
+{
+"image": "506310",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6716,
+"dino": 0.2977,
+"mse": 0.1191
+},
+{
+"image": "506310",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7098,
+"dino": 0.2843,
+"mse": 0.1049
+},
+{
+"image": "506310",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6494,
+"dino": 0.0931,
+"mse": 0.115
+},
+{
+"image": "506310",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6941,
+"dino": 0.0803,
+"mse": 0.0996
+},
+{
+"image": "506310",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7681,
+"dino": 0.2337,
+"mse": 0.0952
+},
+{
+"image": "506310",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.742,
+"dino": 0.2148,
+"mse": 0.1052
+},
+{
+"image": "506310",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6985,
+"dino": 0.2249,
+"mse": 0.0919
+},
+{
+"image": "506310",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7232,
+"dino": 0.1969,
+"mse": 0.0869
+},
+{
+"image": "506310",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7537,
+"dino": 0.1401,
+"mse": 0.0975
+},
+{
+"image": "506310",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7279,
+"dino": 0.1916,
+"mse": 0.0903
+},
+{
+"image": "506310",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7794,
+"dino": 0.2221,
+"mse": 0.0904
+},
+{
+"image": "506310",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7028,
+"dino": 0.2026,
+"mse": 0.1204
+},
+{
+"image": "506310",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7655,
+"dino": 0.2174,
+"mse": 0.0893
+},
+{
+"image": "506310",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7554,
+"dino": 0.2311,
+"mse": 0.0907
+},
+{
+"image": "506310",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6568,
+"dino": 0.1967,
+"mse": 0.1137
+},
+{
+"image": "506310",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7194,
+"dino": 0.1242,
+"mse": 0.1084
+},
+{
+"image": "506310",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7384,
+"dino": 0.2605,
+"mse": 0.0875
+},
+{
+"image": "506310",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.6862,
+"dino": 0.1233,
+"mse": 0.1642
+},
+{
+"image": "506310",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6666,
+"dino": 0.0398,
+"mse": 0.1052
+},
+{
+"image": "506310",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6448,
+"dino": 0.2115,
+"mse": 0.1128
+},
+{
+"image": "574315",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7877,
+"dino": 0.3039,
+"mse": 0.1202
+},
+{
+"image": "574315",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7713,
+"dino": 0.3638,
+"mse": 0.1087
+},
+{
+"image": "574315",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8129,
+"dino": 0.5815,
+"mse": 0.1016
+},
+{
+"image": "574315",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8544,
+"dino": 0.4325,
+"mse": 0.1117
+},
+{
+"image": "574315",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8939,
+"dino": 0.5303,
+"mse": 0.1202
+},
+{
+"image": "574315",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.876,
+"dino": 0.6141,
+"mse": 0.1152
+},
+{
+"image": "574315",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8499,
+"dino": 0.4363,
+"mse": 0.1122
+},
+{
+"image": "574315",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8664,
+"dino": 0.5655,
+"mse": 0.1187
+},
+{
+"image": "574315",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8741,
+"dino": 0.6843,
+"mse": 0.1017
+},
+{
+"image": "574315",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8295,
+"dino": 0.4757,
+"mse": 0.1245
+},
+{
+"image": "574315",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8887,
+"dino": 0.5504,
+"mse": 0.1019
+},
+{
+"image": "574315",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8542,
+"dino": 0.6786,
+"mse": 0.1093
+},
+{
+"image": "574315",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8574,
+"dino": 0.4477,
+"mse": 0.1197
+},
+{
+"image": "574315",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8908,
+"dino": 0.6809,
+"mse": 0.0939
+},
+{
+"image": "574315",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8773,
+"dino": 0.607,
+"mse": 0.1075
+},
+{
+"image": "574315",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.8436,
+"dino": 0.4207,
+"mse": 0.1201
+},
+{
+"image": "574315",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.8736,
+"dino": 0.5295,
+"mse": 0.1079
+},
+{
+"image": "574315",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.8714,
+"dino": 0.619,
+"mse": 0.1151
+},
+{
+"image": "574315",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.794,
+"dino": 0.4198,
+"mse": 0.1348
+},
+{
+"image": "574315",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7866,
+"dino": 0.3975,
+"mse": 0.1124
+},
+{
+"image": "574315",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7978,
+"dino": 0.5427,
+"mse": 0.1019
+},
+{
+"image": "142585",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5138,
+"dino": 0.0596,
+"mse": 0.1511
+},
+{
+"image": "142585",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5555,
+"dino": 0.1114,
+"mse": 0.1432
+},
+{
+"image": "142585",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5652,
+"dino": 0.091,
+"mse": 0.1381
+},
+{
+"image": "142585",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5368,
+"dino": 0.0889,
+"mse": 0.1382
+},
+{
+"image": "142585",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.5546,
+"dino": 0.125,
+"mse": 0.1474
+},
+{
+"image": "142585",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.5666,
+"dino": 0.1084,
+"mse": 0.1363
+},
+{
+"image": "142585",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.5968,
+"dino": 0.2731,
+"mse": 0.1359
+},
+{
+"image": "142585",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.643,
+"dino": 0.1544,
+"mse": 0.1364
+},
+{
+"image": "142585",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6135,
+"dino": 0.3155,
+"mse": 0.1362
+},
+{
+"image": "142585",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6169,
+"dino": 0.1192,
+"mse": 0.1489
+},
+{
+"image": "142585",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6424,
+"dino": 0.1803,
+"mse": 0.1448
+},
+{
+"image": "142585",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6079,
+"dino": 0.2437,
+"mse": 0.1329
+},
+{
+"image": "142585",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.5517,
+"dino": 0.0583,
+"mse": 0.1418
+},
+{
+"image": "142585",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.6264,
+"dino": 0.1139,
+"mse": 0.1451
+},
+{
+"image": "142585",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.5203,
+"dino": 0.1481,
+"mse": 0.1364
+},
+{
+"image": "142585",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6995,
+"dino": 0.3395,
+"mse": 0.1495
+},
+{
+"image": "142585",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7599,
+"dino": 0.3526,
+"mse": 0.1572
+},
+{
+"image": "142585",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6681,
+"dino": 0.271,
+"mse": 0.1565
+},
+{
+"image": "142585",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.5199,
+"dino": 0.1483,
+"mse": 0.1454
+},
+{
+"image": "142585",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.5689,
+"dino": 0.2466,
+"mse": 0.1466
+},
+{
+"image": "142585",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.6031,
+"dino": 0.2464,
+"mse": 0.1239
+},
+{
+"image": "142585",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.5071,
+"dino": 0.1359,
+"mse": 0.1376
+},
+{
+"image": "142585",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.4376,
+"dino": 0.0545,
+"mse": 0.144
+},
+{
+"image": "142585",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.523,
+"dino": 0.0942,
+"mse": 0.1325
+},
+{
+"image": "293474",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8189,
+"dino": 0.7541,
+"mse": 0.1158
+},
+{
+"image": "293474",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8302,
+"dino": 0.7292,
+"mse": 0.1398
+},
+{
+"image": "293474",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.791,
+"dino": 0.5657,
+"mse": 0.1067
+},
+{
+"image": "293474",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8126,
+"dino": 0.6865,
+"mse": 0.1131
+},
+{
+"image": "293474",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.82,
+"dino": 0.6566,
+"mse": 0.1309
+},
+{
+"image": "293474",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7282,
+"dino": 0.603,
+"mse": 0.1036
+},
+{
+"image": "293474",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8217,
+"dino": 0.6789,
+"mse": 0.1035
+},
+{
+"image": "293474",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7319,
+"dino": 0.5018,
+"mse": 0.1325
+},
+{
+"image": "293474",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7201,
+"dino": 0.5017,
+"mse": 0.1084
+},
+{
+"image": "293474",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.854,
+"dino": 0.7149,
+"mse": 0.1037
+},
+{
+"image": "293474",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7911,
+"dino": 0.5424,
+"mse": 0.1313
+},
+{
+"image": "293474",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7186,
+"dino": 0.5045,
+"mse": 0.0863
+},
+{
+"image": "293474",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8532,
+"dino": 0.6489,
+"mse": 0.107
+},
+{
+"image": "293474",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8446,
+"dino": 0.538,
+"mse": 0.1355
+},
+{
+"image": "293474",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7362,
+"dino": 0.5602,
+"mse": 0.095
+},
+{
+"image": "293474",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.8281,
+"dino": 0.6784,
+"mse": 0.107
+},
+{
+"image": "293474",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7899,
+"dino": 0.5641,
+"mse": 0.1284
+},
+{
+"image": "293474",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7487,
+"dino": 0.5431,
+"mse": 0.0983
+},
+{
+"image": "293474",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.8689,
+"dino": 0.7409,
+"mse": 0.1314
+},
+{
+"image": "293474",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.8763,
+"dino": 0.706,
+"mse": 0.1096
+},
+{
+"image": "293474",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.8691,
+"dino": 0.6356,
+"mse": 0.1031
+},
+{
+"image": "95786",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7599,
+"dino": 0.1736,
+"mse": 0.0968
+},
+{
+"image": "95786",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7838,
+"dino": 0.3164,
+"mse": 0.1246
+},
+{
+"image": "95786",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7632,
+"dino": 0.326,
+"mse": 0.1135
+},
+{
+"image": "95786",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8259,
+"dino": 0.4838,
+"mse": 0.1075
+},
+{
+"image": "95786",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7996,
+"dino": 0.5365,
+"mse": 0.1418
+},
+{
+"image": "95786",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7609,
+"dino": 0.3745,
+"mse": 0.1407
+},
+{
+"image": "95786",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7859,
+"dino": 0.5821,
+"mse": 0.1188
+},
+{
+"image": "95786",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8448,
+"dino": 0.6513,
+"mse": 0.1482
+},
+{
+"image": "95786",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7894,
+"dino": 0.5169,
+"mse": 0.14
+},
+{
+"image": "95786",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8483,
+"dino": 0.7317,
+"mse": 0.1079
+},
+{
+"image": "95786",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8186,
+"dino": 0.6528,
+"mse": 0.1212
+},
+{
+"image": "95786",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.8108,
+"dino": 0.6108,
+"mse": 0.1238
+},
+{
+"image": "95786",
+"target": 60,
+"mode": "long",
+"seed": 0,
+"clip": 0.8367,
+"dino": 0.6622,
+"mse": 0.101
+},
+{
+"image": "95786",
+"target": 60,
+"mode": "long",
+"seed": 1,
+"clip": 0.8201,
+"dino": 0.5976,
+"mse": 0.1239
+},
+{
+"image": "95786",
+"target": 60,
+"mode": "long",
+"seed": 2,
+"clip": 0.8327,
+"dino": 0.6204,
+"mse": 0.1324
+},
+{
+"image": "95786",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7754,
+"dino": 0.5219,
+"mse": 0.0962
+},
+{
+"image": "95786",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.749,
+"dino": 0.4458,
+"mse": 0.1131
+},
+{
+"image": "95786",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.773,
+"dino": 0.4598,
+"mse": 0.1049
+},
+{
+"image": "95786",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.7543,
+"dino": 0.4339,
+"mse": 0.0866
+},
+{
+"image": "95786",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7941,
+"dino": 0.4135,
+"mse": 0.1156
+},
+{
+"image": "95786",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7674,
+"dino": 0.5542,
+"mse": 0.1071
+},
+{
+"image": "95786",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7632,
+"dino": 0.2519,
+"mse": 0.0987
+},
+{
+"image": "95786",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.7633,
+"dino": 0.3368,
+"mse": 0.1126
+},
+{
+"image": "95786",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.7515,
+"dino": 0.2724,
+"mse": 0.0989
+},
+{
+"image": "69356",
+"target": 5,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6904,
+"dino": 0.6213,
+"mse": 0.1292
+},
+{
+"image": "69356",
+"target": 5,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8009,
+"dino": 0.7098,
+"mse": 0.1293
+},
+{
+"image": "69356",
+"target": 5,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7722,
+"dino": 0.7662,
+"mse": 0.1207
+},
+{
+"image": "69356",
+"target": 15,
+"mode": "cut",
+"seed": 0,
+"clip": 0.7046,
+"dino": 0.6019,
+"mse": 0.1288
+},
+{
+"image": "69356",
+"target": 15,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7744,
+"dino": 0.6933,
+"mse": 0.1311
+},
+{
+"image": "69356",
+"target": 15,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7508,
+"dino": 0.7594,
+"mse": 0.1221
+},
+{
+"image": "69356",
+"target": 30,
+"mode": "cut",
+"seed": 0,
+"clip": 0.6946,
+"dino": 0.6429,
+"mse": 0.1267
+},
+{
+"image": "69356",
+"target": 30,
+"mode": "cut",
+"seed": 1,
+"clip": 0.7344,
+"dino": 0.7018,
+"mse": 0.1239
+},
+{
+"image": "69356",
+"target": 30,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6709,
+"dino": 0.7068,
+"mse": 0.1249
+},
+{
+"image": "69356",
+"target": 60,
+"mode": "cut",
+"seed": 0,
+"clip": 0.641,
+"dino": 0.6874,
+"mse": 0.1235
+},
+{
+"image": "69356",
+"target": 60,
+"mode": "cut",
+"seed": 1,
+"clip": 0.6977,
+"dino": 0.697,
+"mse": 0.1221
+},
+{
+"image": "69356",
+"target": 60,
+"mode": "cut",
+"seed": 2,
+"clip": 0.6923,
+"dino": 0.6961,
+"mse": 0.1191
+},
+{
+"image": "69356",
+"target": 120,
+"mode": "cut",
+"seed": 0,
+"clip": 0.8361,
+"dino": 0.7675,
+"mse": 0.1262
+},
+{
+"image": "69356",
+"target": 120,
+"mode": "cut",
+"seed": 1,
+"clip": 0.8243,
+"dino": 0.7756,
+"mse": 0.1308
+},
+{
+"image": "69356",
+"target": 120,
+"mode": "cut",
+"seed": 2,
+"clip": 0.7452,
+"dino": 0.6992,
+"mse": 0.1241
+},
+{
+"image": "69356",
+"target": 120,
+"mode": "long",
+"seed": 0,
+"clip": 0.6598,
+"dino": 0.737,
+"mse": 0.1261
+},
+{
+"image": "69356",
+"target": 120,
+"mode": "long",
+"seed": 1,
+"clip": 0.7863,
+"dino": 0.7134,
+"mse": 0.1408
+},
+{
+"image": "69356",
+"target": 120,
+"mode": "long",
+"seed": 2,
+"clip": 0.7451,
+"dino": 0.7338,
+"mse": 0.1247
+},
+{
+"image": "69356",
+"target": "human",
+"mode": "cut",
+"seed": 0,
+"clip": 0.7338,
+"dino": 0.6562,
+"mse": 0.1353
+},
+{
+"image": "69356",
+"target": "human",
+"mode": "cut",
+"seed": 1,
+"clip": 0.6853,
+"dino": 0.5681,
+"mse": 0.1295
+},
+{
+"image": "69356",
+"target": "human",
+"mode": "cut",
+"seed": 2,
+"clip": 0.6792,
+"dino": 0.6687,
+"mse": 0.1275
+}
+],
+"caps2": [
+{
+"image": "cats",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Cats on couch"
+},
+{
+"image": "cats",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "two cats sleeping on pink couch"
+},
+{
+"image": "living_room",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Dining Room"
+},
+{
+"image": "living_room",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Dining room with woman and table"
+},
+{
+"image": "skier",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Skier on slope"
+},
+{
+"image": "skier",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Woman skiing on snow"
+},
+{
+"image": "tennis_kids",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Tennis players"
+},
+{
+"image": "tennis_kids",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Group of children on tennis court"
+},
+{
+"image": "bear",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Bear in grass"
+},
+{
+"image": "bear",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "brown bear in grass"
+},
+{
+"image": "stop_sign",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Stop sign"
+},
+{
+"image": "stop_sign",
+"target": "max8",
+"words": 5,
+"tokens": 7,
+"caption": "Stop sign on street corner"
+},
+{
+"image": "365642",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Woman on toilet"
+},
+{
+"image": "365642",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "woman sitting on toilet"
+},
+{
+"image": "399764",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Cow and man"
+},
+{
+"image": "399764",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Cow with red ribbon"
+},
+{
+"image": "36660",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "broken phone"
+},
+{
+"image": "36660",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "broken cell phone on wooden floor"
+},
+{
+"image": "244411",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Cows in field"
+},
+{
+"image": "244411",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Two black cows in grassy field"
+},
+{
+"image": "484351",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "School classroom"
+},
+{
+"image": "484351",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "School classroom with students and adults"
+},
+{
+"image": "461275",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Street signs"
+},
+{
+"image": "461275",
+"target": "max8",
+"words": 8,
+"tokens": 11,
+"caption": "Street signs for Furnace St and Crapo St"
+},
+{
+"image": "383621",
+"target": "max3",
+"words": 1,
+"tokens": 3,
+"caption": "Airplane"
+},
+{
+"image": "383621",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Airplane flying in sky"
+},
+{
+"image": "288882",
+"target": "max3",
+"words": 1,
+"tokens": 4,
+"caption": "Giraffes"
+},
+{
+"image": "288882",
+"target": "max8",
+"words": 4,
+"tokens": 7,
+"caption": "Two giraffes standing together"
+},
+{
+"image": "453981",
+"target": "max3",
+"words": 5,
+"tokens": 7,
+"caption": "Two bears playing on grass"
+},
+{
+"image": "453981",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Two black bears playing on grass"
+},
+{
+"image": "341469",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Luggage Display"
+},
+{
+"image": "341469",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Man standing with luggage"
+},
+{
+"image": "557672",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "woman umbrella"
+},
+{
+"image": "557672",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "woman holding orange umbrella"
+},
+{
+"image": "206027",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "pizza slice"
+},
+{
+"image": "206027",
+"target": "max8",
+"words": 5,
+"tokens": 7,
+"caption": "slice of pizza with sauce"
+},
+{
+"image": "477955",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Kite Surfing"
+},
+{
+"image": "477955",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Kite surfer on beach"
+},
+{
+"image": "134856",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Horseback riders"
+},
+{
+"image": "134856",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Two people on horseback near ocean"
+},
+{
+"image": "267940",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Ferry at dock"
+},
+{
+"image": "267940",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Ferry docked in harbor"
+},
+{
+"image": "135561",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "kitchen scene"
+},
+{
+"image": "135561",
+"target": "max8",
+"words": 5,
+"tokens": 7,
+"caption": "kitchen with refrigerator and cabinets"
+},
+{
+"image": "91495",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Baseball game"
+},
+{
+"image": "91495",
+"target": "max8",
+"words": 4,
+"tokens": 6,
+"caption": "Baseball players on field"
+},
+{
+"image": "235784",
+"target": "max3",
+"words": 3,
+"tokens": 5,
+"caption": "Person in snow"
+},
+{
+"image": "235784",
+"target": "max8",
+"words": 5,
+"tokens": 7,
+"caption": "Person in snow with backpack"
+},
+{
+"image": "506310",
+"target": "max3",
+"words": 1,
+"tokens": 3,
+"caption": "Refrigerator"
+},
+{
+"image": "506310",
+"target": "max8",
+"words": 5,
+"tokens": 7,
+"caption": "old refrigerator in abandoned room"
+},
+{
+"image": "574315",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "cat laptop"
+},
+{
+"image": "574315",
+"target": "max8",
+"words": 3,
+"tokens": 5,
+"caption": "cat on laptop"
+},
+{
+"image": "142585",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Traffic scene"
+},
+{
+"image": "142585",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Traffic scene with vehicles and pedestrians"
+},
+{
+"image": "293474",
+"target": "max3",
+"words": 2,
+"tokens": 5,
+"caption": "Fire hydrant"
+},
+{
+"image": "293474",
+"target": "max8",
+"words": 5,
+"tokens": 8,
+"caption": "Yellow fire hydrant on sidewalk"
+},
+{
+"image": "95786",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "ceramic pots"
+},
+{
+"image": "95786",
+"target": "max8",
+"words": 3,
+"tokens": 5,
+"caption": "ceramic pottery pieces"
+},
+{
+"image": "69356",
+"target": "max3",
+"words": 2,
+"tokens": 4,
+"caption": "Fruit Market"
+},
+{
+"image": "69356",
+"target": "max8",
+"words": 6,
+"tokens": 8,
+"caption": "Fruit stand with man and woman"
+}
+],
+"rows2": [
+{
+"image": "cats",
+"target": "max3",
+"seed": 0,
+"clip": 0.7703,
+"dino": 0.4098,
+"mse": 0.1448
+},
+{
+"image": "cats",
+"target": "max3",
+"seed": 1,
+"clip": 0.7534,
+"dino": 0.341,
+"mse": 0.1339
+},
+{
+"image": "cats",
+"target": "max3",
+"seed": 2,
+"clip": 0.7233,
+"dino": 0.349,
+"mse": 0.1223
+},
+{
+"image": "cats",
+"target": "max8",
+"seed": 0,
+"clip": 0.7905,
+"dino": 0.4164,
+"mse": 0.1248
+},
+{
+"image": "cats",
+"target": "max8",
+"seed": 1,
+"clip": 0.7918,
+"dino": 0.4074,
+"mse": 0.1067
+},
+{
+"image": "cats",
+"target": "max8",
+"seed": 2,
+"clip": 0.8285,
+"dino": 0.4082,
+"mse": 0.1136
+},
+{
+"image": "living_room",
+"target": "max3",
+"seed": 0,
+"clip": 0.7087,
+"dino": 0.2627,
+"mse": 0.0722
+},
+{
+"image": "living_room",
+"target": "max3",
+"seed": 1,
+"clip": 0.7137,
+"dino": 0.2781,
+"mse": 0.0669
+},
+{
+"image": "living_room",
+"target": "max3",
+"seed": 2,
+"clip": 0.7043,
+"dino": 0.213,
+"mse": 0.0717
+},
+{
+"image": "living_room",
+"target": "max8",
+"seed": 0,
+"clip": 0.6738,
+"dino": 0.3346,
+"mse": 0.0663
+},
+{
+"image": "living_room",
+"target": "max8",
+"seed": 1,
+"clip": 0.6512,
+"dino": 0.2547,
+"mse": 0.0872
+},
+{
+"image": "living_room",
+"target": "max8",
+"seed": 2,
+"clip": 0.6797,
+"dino": 0.2438,
+"mse": 0.0651
+},
+{
+"image": "skier",
+"target": "max3",
+"seed": 0,
+"clip": 0.7828,
+"dino": 0.5615,
+"mse": 0.1849
+},
+{
+"image": "skier",
+"target": "max3",
+"seed": 1,
+"clip": 0.8008,
+"dino": 0.581,
+"mse": 0.1592
+},
+{
+"image": "skier",
+"target": "max3",
+"seed": 2,
+"clip": 0.841,
+"dino": 0.7087,
+"mse": 0.1332
+},
+{
+"image": "skier",
+"target": "max8",
+"seed": 0,
+"clip": 0.8184,
+"dino": 0.7983,
+"mse": 0.1613
+},
+{
+"image": "skier",
+"target": "max8",
+"seed": 1,
+"clip": 0.8377,
+"dino": 0.8039,
+"mse": 0.196
+},
+{
+"image": "skier",
+"target": "max8",
+"seed": 2,
+"clip": 0.8214,
+"dino": 0.8047,
+"mse": 0.1293
+},
+{
+"image": "tennis_kids",
+"target": "max3",
+"seed": 0,
+"clip": 0.5504,
+"dino": 0.5933,
+"mse": 0.1348
+},
+{
+"image": "tennis_kids",
+"target": "max3",
+"seed": 1,
+"clip": 0.5462,
+"dino": 0.6026,
+"mse": 0.1105
+},
+{
+"image": "tennis_kids",
+"target": "max3",
+"seed": 2,
+"clip": 0.5889,
+"dino": 0.6008,
+"mse": 0.1082
+},
+{
+"image": "tennis_kids",
+"target": "max8",
+"seed": 0,
+"clip": 0.5637,
+"dino": 0.6785,
+"mse": 0.1325
+},
+{
+"image": "tennis_kids",
+"target": "max8",
+"seed": 1,
+"clip": 0.6416,
+"dino": 0.697,
+"mse": 0.1349
+},
+{
+"image": "tennis_kids",
+"target": "max8",
+"seed": 2,
+"clip": 0.6622,
+"dino": 0.6778,
+"mse": 0.1144
+},
+{
+"image": "bear",
+"target": "max3",
+"seed": 0,
+"clip": 0.9119,
+"dino": 0.8325,
+"mse": 0.1338
+},
+{
+"image": "bear",
+"target": "max3",
+"seed": 1,
+"clip": 0.8875,
+"dino": 0.856,
+"mse": 0.1532
+},
+{
+"image": "bear",
+"target": "max3",
+"seed": 2,
+"clip": 0.9287,
+"dino": 0.8601,
+"mse": 0.14
+},
+{
+"image": "bear",
+"target": "max8",
+"seed": 0,
+"clip": 0.9098,
+"dino": 0.8664,
+"mse": 0.1401
+},
+{
+"image": "bear",
+"target": "max8",
+"seed": 1,
+"clip": 0.8959,
+"dino": 0.8549,
+"mse": 0.148
+},
+{
+"image": "bear",
+"target": "max8",
+"seed": 2,
+"clip": 0.9303,
+"dino": 0.8672,
+"mse": 0.1326
+},
+{
+"image": "stop_sign",
+"target": "max3",
+"seed": 0,
+"clip": 0.5067,
+"dino": 0.2599,
+"mse": 0.143
+},
+{
+"image": "stop_sign",
+"target": "max3",
+"seed": 1,
+"clip": 0.601,
+"dino": 0.4493,
+"mse": 0.1245
+},
+{
+"image": "stop_sign",
+"target": "max3",
+"seed": 2,
+"clip": 0.5443,
+"dino": 0.2979,
+"mse": 0.1217
+},
+{
+"image": "stop_sign",
+"target": "max8",
+"seed": 0,
+"clip": 0.5561,
+"dino": 0.3308,
+"mse": 0.1238
+},
+{
+"image": "stop_sign",
+"target": "max8",
+"seed": 1,
+"clip": 0.5261,
+"dino": 0.3696,
+"mse": 0.1247
+},
+{
+"image": "stop_sign",
+"target": "max8",
+"seed": 2,
+"clip": 0.5503,
+"dino": 0.33,
+"mse": 0.1297
+},
+{
+"image": "365642",
+"target": "max3",
+"seed": 0,
+"clip": 0.5818,
+"dino": 0.243,
+"mse": 0.1673
+},
+{
+"image": "365642",
+"target": "max3",
+"seed": 1,
+"clip": 0.5992,
+"dino": 0.2682,
+"mse": 0.1218
+},
+{
+"image": "365642",
+"target": "max3",
+"seed": 2,
+"clip": 0.5727,
+"dino": 0.2421,
+"mse": 0.1427
+},
+{
+"image": "365642",
+"target": "max8",
+"seed": 0,
+"clip": 0.588,
+"dino": 0.3149,
+"mse": 0.1812
+},
+{
+"image": "365642",
+"target": "max8",
+"seed": 1,
+"clip": 0.5642,
+"dino": 0.2865,
+"mse": 0.1332
+},
+{
+"image": "365642",
+"target": "max8",
+"seed": 2,
+"clip": 0.5921,
+"dino": 0.2647,
+"mse": 0.1481
+},
+{
+"image": "399764",
+"target": "max3",
+"seed": 0,
+"clip": 0.6689,
+"dino": 0.3772,
+"mse": 0.1339
+},
+{
+"image": "399764",
+"target": "max3",
+"seed": 1,
+"clip": 0.6408,
+"dino": 0.46,
+"mse": 0.1103
+},
+{
+"image": "399764",
+"target": "max3",
+"seed": 2,
+"clip": 0.6539,
+"dino": 0.5496,
+"mse": 0.1167
+},
+{
+"image": "399764",
+"target": "max8",
+"seed": 0,
+"clip": 0.638,
+"dino": 0.5585,
+"mse": 0.1454
+},
+{
+"image": "399764",
+"target": "max8",
+"seed": 1,
+"clip": 0.6517,
+"dino": 0.5532,
+"mse": 0.1321
+},
+{
+"image": "399764",
+"target": "max8",
+"seed": 2,
+"clip": 0.6119,
+"dino": 0.5507,
+"mse": 0.1312
+},
+{
+"image": "36660",
+"target": "max3",
+"seed": 0,
+"clip": 0.7902,
+"dino": 0.4112,
+"mse": 0.1412
+},
+{
+"image": "36660",
+"target": "max3",
+"seed": 1,
+"clip": 0.7595,
+"dino": 0.3359,
+"mse": 0.0977
+},
+{
+"image": "36660",
+"target": "max3",
+"seed": 2,
+"clip": 0.6983,
+"dino": 0.2217,
+"mse": 0.0923
+},
+{
+"image": "36660",
+"target": "max8",
+"seed": 0,
+"clip": 0.7605,
+"dino": 0.3573,
+"mse": 0.0897
+},
+{
+"image": "36660",
+"target": "max8",
+"seed": 1,
+"clip": 0.7994,
+"dino": 0.3325,
+"mse": 0.0581
+},
+{
+"image": "36660",
+"target": "max8",
+"seed": 2,
+"clip": 0.7978,
+"dino": 0.402,
+"mse": 0.0671
+},
+{
+"image": "244411",
+"target": "max3",
+"seed": 0,
+"clip": 0.7712,
+"dino": 0.7242,
+"mse": 0.0763
+},
+{
+"image": "244411",
+"target": "max3",
+"seed": 1,
+"clip": 0.7727,
+"dino": 0.7514,
+"mse": 0.0796
+},
+{
+"image": "244411",
+"target": "max3",
+"seed": 2,
+"clip": 0.7955,
+"dino": 0.6772,
+"mse": 0.0687
+},
+{
+"image": "244411",
+"target": "max8",
+"seed": 0,
+"clip": 0.8257,
+"dino": 0.6068,
+"mse": 0.0947
+},
+{
+"image": "244411",
+"target": "max8",
+"seed": 1,
+"clip": 0.8246,
+"dino": 0.6737,
+"mse": 0.0907
+},
+{
+"image": "244411",
+"target": "max8",
+"seed": 2,
+"clip": 0.7858,
+"dino": 0.7323,
+"mse": 0.0715
+},
+{
+"image": "484351",
+"target": "max3",
+"seed": 0,
+"clip": 0.4704,
+"dino": 0.2989,
+"mse": 0.1349
+},
+{
+"image": "484351",
+"target": "max3",
+"seed": 1,
+"clip": 0.5329,
+"dino": 0.4258,
+"mse": 0.1264
+},
+{
+"image": "484351",
+"target": "max3",
+"seed": 2,
+"clip": 0.5086,
+"dino": 0.3556,
+"mse": 0.1377
+},
+{
+"image": "484351",
+"target": "max8",
+"seed": 0,
+"clip": 0.5338,
+"dino": 0.5229,
+"mse": 0.1483
+},
+{
+"image": "484351",
+"target": "max8",
+"seed": 1,
+"clip": 0.6263,
+"dino": 0.6418,
+"mse": 0.1427
+},
+{
+"image": "484351",
+"target": "max8",
+"seed": 2,
+"clip": 0.5933,
+"dino": 0.5886,
+"mse": 0.1316
+},
+{
+"image": "461275",
+"target": "max3",
+"seed": 0,
+"clip": 0.6447,
+"dino": 0.3048,
+"mse": 0.1666
+},
+{
+"image": "461275",
+"target": "max3",
+"seed": 1,
+"clip": 0.6534,
+"dino": 0.445,
+"mse": 0.1373
+},
+{
+"image": "461275",
+"target": "max3",
+"seed": 2,
+"clip": 0.6222,
+"dino": 0.2752,
+"mse": 0.1545
+},
+{
+"image": "461275",
+"target": "max8",
+"seed": 0,
+"clip": 0.6303,
+"dino": 0.2866,
+"mse": 0.162
+},
+{
+"image": "461275",
+"target": "max8",
+"seed": 1,
+"clip": 0.6837,
+"dino": 0.1357,
+"mse": 0.151
+},
+{
+"image": "461275",
+"target": "max8",
+"seed": 2,
+"clip": 0.71,
+"dino": 0.2618,
+"mse": 0.1626
+},
+{
+"image": "383621",
+"target": "max3",
+"seed": 0,
+"clip": 0.5684,
+"dino": 0.2579,
+"mse": 0.046
+},
+{
+"image": "383621",
+"target": "max3",
+"seed": 1,
+"clip": 0.6724,
+"dino": 0.1535,
+"mse": 0.0517
+},
+{
+"image": "383621",
+"target": "max3",
+"seed": 2,
+"clip": 0.6922,
+"dino": 0.1824,
+"mse": 0.0319
+},
+{
+"image": "383621",
+"target": "max8",
+"seed": 0,
+"clip": 0.5939,
+"dino": 0.08,
+"mse": 0.0828
+},
+{
+"image": "383621",
+"target": "max8",
+"seed": 1,
+"clip": 0.6738,
+"dino": 0.1326,
+"mse": 0.0516
+},
+{
+"image": "383621",
+"target": "max8",
+"seed": 2,
+"clip": 0.723,
+"dino": 0.2325,
+"mse": 0.0619
+},
+{
+"image": "288882",
+"target": "max3",
+"seed": 0,
+"clip": 0.788,
+"dino": 0.6603,
+"mse": 0.1065
+},
+{
+"image": "288882",
+"target": "max3",
+"seed": 1,
+"clip": 0.8008,
+"dino": 0.6404,
+"mse": 0.0975
+},
+{
+"image": "288882",
+"target": "max3",
+"seed": 2,
+"clip": 0.7679,
+"dino": 0.6471,
+"mse": 0.0887
+},
+{
+"image": "288882",
+"target": "max8",
+"seed": 0,
+"clip": 0.8217,
+"dino": 0.6041,
+"mse": 0.1039
+},
+{
+"image": "288882",
+"target": "max8",
+"seed": 1,
+"clip": 0.8179,
+"dino": 0.6149,
+"mse": 0.0942
+},
+{
+"image": "288882",
+"target": "max8",
+"seed": 2,
+"clip": 0.7852,
+"dino": 0.6402,
+"mse": 0.1162
+},
+{
+"image": "453981",
+"target": "max3",
+"seed": 0,
+"clip": 0.7827,
+"dino": 0.3613,
+"mse": 0.0979
+},
+{
+"image": "453981",
+"target": "max3",
+"seed": 1,
+"clip": 0.7653,
+"dino": 0.3697,
+"mse": 0.0862
+},
+{
+"image": "453981",
+"target": "max3",
+"seed": 2,
+"clip": 0.7717,
+"dino": 0.3634,
+"mse": 0.0964
+},
+{
+"image": "453981",
+"target": "max8",
+"seed": 0,
+"clip": 0.7628,
+"dino": 0.4244,
+"mse": 0.1281
+},
+{
+"image": "453981",
+"target": "max8",
+"seed": 1,
+"clip": 0.7603,
+"dino": 0.4377,
+"mse": 0.1182
+},
+{
+"image": "453981",
+"target": "max8",
+"seed": 2,
+"clip": 0.786,
+"dino": 0.4752,
+"mse": 0.1155
+},
+{
+"image": "341469",
+"target": "max3",
+"seed": 0,
+"clip": 0.6033,
+"dino": 0.5181,
+"mse": 0.1482
+},
+{
+"image": "341469",
+"target": "max3",
+"seed": 1,
+"clip": 0.6002,
+"dino": 0.5974,
+"mse": 0.1691
+},
+{
+"image": "341469",
+"target": "max3",
+"seed": 2,
+"clip": 0.588,
+"dino": 0.4897,
+"mse": 0.1649
+},
+{
+"image": "341469",
+"target": "max8",
+"seed": 0,
+"clip": 0.6134,
+"dino": 0.268,
+"mse": 0.1553
+},
+{
+"image": "341469",
+"target": "max8",
+"seed": 1,
+"clip": 0.5943,
+"dino": 0.401,
+"mse": 0.1759
+},
+{
+"image": "341469",
+"target": "max8",
+"seed": 2,
+"clip": 0.6369,
+"dino": 0.5049,
+"mse": 0.1714
+},
+{
+"image": "557672",
+"target": "max3",
+"seed": 0,
+"clip": 0.6413,
+"dino": 0.2825,
+"mse": 0.1519
+},
+{
+"image": "557672",
+"target": "max3",
+"seed": 1,
+"clip": 0.7229,
+"dino": 0.1575,
+"mse": 0.1564
+},
+{
+"image": "557672",
+"target": "max3",
+"seed": 2,
+"clip": 0.6934,
+"dino": 0.1699,
+"mse": 0.1733
+},
+{
+"image": "557672",
+"target": "max8",
+"seed": 0,
+"clip": 0.733,
+"dino": 0.3934,
+"mse": 0.1447
+},
+{
+"image": "557672",
+"target": "max8",
+"seed": 1,
+"clip": 0.6953,
+"dino": 0.3476,
+"mse": 0.1514
+},
+{
+"image": "557672",
+"target": "max8",
+"seed": 2,
+"clip": 0.6865,
+"dino": 0.2396,
+"mse": 0.1516
+},
+{
+"image": "206027",
+"target": "max3",
+"seed": 0,
+"clip": 0.6183,
+"dino": 0.5469,
+"mse": 0.1555
+},
+{
+"image": "206027",
+"target": "max3",
+"seed": 1,
+"clip": 0.6654,
+"dino": 0.5546,
+"mse": 0.1476
+},
+{
+"image": "206027",
+"target": "max3",
+"seed": 2,
+"clip": 0.6439,
+"dino": 0.5478,
+"mse": 0.1389
+},
+{
+"image": "206027",
+"target": "max8",
+"seed": 0,
+"clip": 0.6238,
+"dino": 0.5473,
+"mse": 0.1395
+},
+{
+"image": "206027",
+"target": "max8",
+"seed": 1,
+"clip": 0.6099,
+"dino": 0.5962,
+"mse": 0.1628
+},
+{
+"image": "206027",
+"target": "max8",
+"seed": 2,
+"clip": 0.6071,
+"dino": 0.6023,
+"mse": 0.1628
+},
+{
+"image": "477955",
+"target": "max3",
+"seed": 0,
+"clip": 0.8059,
+"dino": 0.3434,
+"mse": 0.1752
+},
+{
+"image": "477955",
+"target": "max3",
+"seed": 1,
+"clip": 0.7791,
+"dino": 0.3979,
+"mse": 0.1841
+},
+{
+"image": "477955",
+"target": "max3",
+"seed": 2,
+"clip": 0.823,
+"dino": 0.3304,
+"mse": 0.1286
+},
+{
+"image": "477955",
+"target": "max8",
+"seed": 0,
+"clip": 0.7542,
+"dino": 0.203,
+"mse": 0.1602
+},
+{
+"image": "477955",
+"target": "max8",
+"seed": 1,
+"clip": 0.7992,
+"dino": 0.4014,
+"mse": 0.1853
+},
+{
+"image": "477955",
+"target": "max8",
+"seed": 2,
+"clip": 0.8065,
+"dino": 0.2423,
+"mse": 0.1306
+},
+{
+"image": "134856",
+"target": "max3",
+"seed": 0,
+"clip": 0.5393,
+"dino": 0.3978,
+"mse": 0.1067
+},
+{
+"image": "134856",
+"target": "max3",
+"seed": 1,
+"clip": 0.4265,
+"dino": 0.3452,
+"mse": 0.1113
+},
+{
+"image": "134856",
+"target": "max3",
+"seed": 2,
+"clip": 0.4448,
+"dino": 0.2817,
+"mse": 0.0803
+},
+{
+"image": "134856",
+"target": "max8",
+"seed": 0,
+"clip": 0.5677,
+"dino": 0.479,
+"mse": 0.0771
+},
+{
+"image": "134856",
+"target": "max8",
+"seed": 1,
+"clip": 0.6412,
+"dino": 0.3288,
+"mse": 0.089
+},
+{
+"image": "134856",
+"target": "max8",
+"seed": 2,
+"clip": 0.6314,
+"dino": 0.53,
+"mse": 0.0601
+},
+{
+"image": "267940",
+"target": "max3",
+"seed": 0,
+"clip": 0.717,
+"dino": 0.3817,
+"mse": 0.1675
+},
+{
+"image": "267940",
+"target": "max3",
+"seed": 1,
+"clip": 0.7059,
+"dino": 0.387,
+"mse": 0.1309
+},
+{
+"image": "267940",
+"target": "max3",
+"seed": 2,
+"clip": 0.7213,
+"dino": 0.5025,
+"mse": 0.117
+},
+{
+"image": "267940",
+"target": "max8",
+"seed": 0,
+"clip": 0.6379,
+"dino": 0.2669,
+"mse": 0.1361
+},
+{
+"image": "267940",
+"target": "max8",
+"seed": 1,
+"clip": 0.6685,
+"dino": 0.4339,
+"mse": 0.1318
+},
+{
+"image": "267940",
+"target": "max8",
+"seed": 2,
+"clip": 0.6123,
+"dino": 0.3487,
+"mse": 0.1118
+},
+{
+"image": "135561",
+"target": "max3",
+"seed": 0,
+"clip": 0.5782,
+"dino": 0.2871,
+"mse": 0.1064
+},
+{
+"image": "135561",
+"target": "max3",
+"seed": 1,
+"clip": 0.6013,
+"dino": 0.4739,
+"mse": 0.0915
+},
+{
+"image": "135561",
+"target": "max3",
+"seed": 2,
+"clip": 0.6128,
+"dino": 0.4105,
+"mse": 0.0952
+},
+{
+"image": "135561",
+"target": "max8",
+"seed": 0,
+"clip": 0.7262,
+"dino": 0.4773,
+"mse": 0.1191
+},
+{
+"image": "135561",
+"target": "max8",
+"seed": 1,
+"clip": 0.7021,
+"dino": 0.4877,
+"mse": 0.11
+},
+{
+"image": "135561",
+"target": "max8",
+"seed": 2,
+"clip": 0.6549,
+"dino": 0.4635,
+"mse": 0.1224
+},
+{
+"image": "91495",
+"target": "max3",
+"seed": 0,
+"clip": 0.5758,
+"dino": 0.3667,
+"mse": 0.1133
+},
+{
+"image": "91495",
+"target": "max3",
+"seed": 1,
+"clip": 0.6155,
+"dino": 0.6296,
+"mse": 0.1197
+},
+{
+"image": "91495",
+"target": "max3",
+"seed": 2,
+"clip": 0.6341,
+"dino": 0.4919,
+"mse": 0.1387
+},
+{
+"image": "91495",
+"target": "max8",
+"seed": 0,
+"clip": 0.7257,
+"dino": 0.6096,
+"mse": 0.1249
+},
+{
+"image": "91495",
+"target": "max8",
+"seed": 1,
+"clip": 0.6547,
+"dino": 0.7513,
+"mse": 0.1315
+},
+{
+"image": "91495",
+"target": "max8",
+"seed": 2,
+"clip": 0.5734,
+"dino": 0.5547,
+"mse": 0.12
+},
+{
+"image": "235784",
+"target": "max3",
+"seed": 0,
+"clip": 0.7347,
+"dino": 0.1693,
+"mse": 0.1429
+},
+{
+"image": "235784",
+"target": "max3",
+"seed": 1,
+"clip": 0.7505,
+"dino": 0.2683,
+"mse": 0.1221
+},
+{
+"image": "235784",
+"target": "max3",
+"seed": 2,
+"clip": 0.7196,
+"dino": 0.134,
+"mse": 0.1273
+},
+{
+"image": "235784",
+"target": "max8",
+"seed": 0,
+"clip": 0.7884,
+"dino": 0.5203,
+"mse": 0.1726
+},
+{
+"image": "235784",
+"target": "max8",
+"seed": 1,
+"clip": 0.8048,
+"dino": 0.4275,
+"mse": 0.1724
+},
+{
+"image": "235784",
+"target": "max8",
+"seed": 2,
+"clip": 0.8145,
+"dino": 0.5292,
+"mse": 0.1608
+},
+{
+"image": "506310",
+"target": "max3",
+"seed": 0,
+"clip": 0.4384,
+"dino": 0.5456,
+"mse": 0.1887
+},
+{
+"image": "506310",
+"target": "max3",
+"seed": 1,
+"clip": 0.5185,
+"dino": 0.6025,
+"mse": 0.1464
+},
+{
+"image": "506310",
+"target": "max3",
+"seed": 2,
+"clip": 0.4934,
+"dino": 0.5606,
+"mse": 0.15
+},
+{
+"image": "506310",
+"target": "max8",
+"seed": 0,
+"clip": 0.6669,
+"dino": 0.2637,
+"mse": 0.1445
+},
+{
+"image": "506310",
+"target": "max8",
+"seed": 1,
+"clip": 0.6966,
+"dino": 0.3988,
+"mse": 0.1099
+},
+{
+"image": "506310",
+"target": "max8",
+"seed": 2,
+"clip": 0.7153,
+"dino": 0.2409,
+"mse": 0.1168
+},
+{
+"image": "574315",
+"target": "max3",
+"seed": 0,
+"clip": 0.7713,
+"dino": 0.4262,
+"mse": 0.1237
+},
+{
+"image": "574315",
+"target": "max3",
+"seed": 1,
+"clip": 0.7447,
+"dino": 0.3815,
+"mse": 0.1051
+},
+{
+"image": "574315",
+"target": "max3",
+"seed": 2,
+"clip": 0.7693,
+"dino": 0.4522,
+"mse": 0.1022
+},
+{
+"image": "574315",
+"target": "max8",
+"seed": 0,
+"clip": 0.8262,
+"dino": 0.2017,
+"mse": 0.1266
+},
+{
+"image": "574315",
+"target": "max8",
+"seed": 1,
+"clip": 0.7658,
+"dino": 0.3511,
+"mse": 0.1075
+},
+{
+"image": "574315",
+"target": "max8",
+"seed": 2,
+"clip": 0.7504,
+"dino": 0.5271,
+"mse": 0.1102
+},
+{
+"image": "142585",
+"target": "max3",
+"seed": 0,
+"clip": 0.4697,
+"dino": 0.0499,
+"mse": 0.1144
+},
+{
+"image": "142585",
+"target": "max3",
+"seed": 1,
+"clip": 0.5136,
+"dino": 0.0755,
+"mse": 0.116
+},
+{
+"image": "142585",
+"target": "max3",
+"seed": 2,
+"clip": 0.5915,
+"dino": 0.0664,
+"mse": 0.1272
+},
+{
+"image": "142585",
+"target": "max8",
+"seed": 0,
+"clip": 0.5485,
+"dino": 0.0477,
+"mse": 0.1603
+},
+{
+"image": "142585",
+"target": "max8",
+"seed": 1,
+"clip": 0.5843,
+"dino": 0.1236,
+"mse": 0.1498
+},
+{
+"image": "142585",
+"target": "max8",
+"seed": 2,
+"clip": 0.5557,
+"dino": 0.0759,
+"mse": 0.1566
+},
+{
+"image": "293474",
+"target": "max3",
+"seed": 0,
+"clip": 0.8226,
+"dino": 0.718,
+"mse": 0.1217
+},
+{
+"image": "293474",
+"target": "max3",
+"seed": 1,
+"clip": 0.8077,
+"dino": 0.6226,
+"mse": 0.1133
+},
+{
+"image": "293474",
+"target": "max3",
+"seed": 2,
+"clip": 0.81,
+"dino": 0.6522,
+"mse": 0.1115
+},
+{
+"image": "293474",
+"target": "max8",
+"seed": 0,
+"clip": 0.8382,
+"dino": 0.6978,
+"mse": 0.1122
+},
+{
+"image": "293474",
+"target": "max8",
+"seed": 1,
+"clip": 0.8512,
+"dino": 0.6688,
+"mse": 0.0993
+},
+{
+"image": "293474",
+"target": "max8",
+"seed": 2,
+"clip": 0.8228,
+"dino": 0.4648,
+"mse": 0.092
+},
+{
+"image": "95786",
+"target": "max3",
+"seed": 0,
+"clip": 0.761,
+"dino": 0.508,
+"mse": 0.1361
+},
+{
+"image": "95786",
+"target": "max3",
+"seed": 1,
+"clip": 0.765,
+"dino": 0.4873,
+"mse": 0.1312
+},
+{
+"image": "95786",
+"target": "max3",
+"seed": 2,
+"clip": 0.7495,
+"dino": 0.5653,
+"mse": 0.1387
+},
+{
+"image": "95786",
+"target": "max8",
+"seed": 0,
+"clip": 0.777,
+"dino": 0.518,
+"mse": 0.126
+},
+{
+"image": "95786",
+"target": "max8",
+"seed": 1,
+"clip": 0.776,
+"dino": 0.525,
+"mse": 0.1356
+},
+{
+"image": "95786",
+"target": "max8",
+"seed": 2,
+"clip": 0.7618,
+"dino": 0.578,
+"mse": 0.14
+},
+{
+"image": "69356",
+"target": "max3",
+"seed": 0,
+"clip": 0.7168,
+"dino": 0.6912,
+"mse": 0.1282
+},
+{
+"image": "69356",
+"target": "max3",
+"seed": 1,
+"clip": 0.697,
+"dino": 0.692,
+"mse": 0.1261
+},
+{
+"image": "69356",
+"target": "max3",
+"seed": 2,
+"clip": 0.6603,
+"dino": 0.6905,
+"mse": 0.1262
+},
+{
+"image": "69356",
+"target": "max8",
+"seed": 0,
+"clip": 0.6563,
+"dino": 0.7332,
+"mse": 0.1304
+},
+{
+"image": "69356",
+"target": "max8",
+"seed": 1,
+"clip": 0.694,
+"dino": 0.6781,
+"mse": 0.1052
+},
+{
+"image": "69356",
+"target": "max8",
+"seed": 2,
+"clip": 0.6188,
+"dino": 0.6906,
+"mse": 0.1015
+},
+{
+"image": "cats",
+"target": "30split",
+"seed": 0,
+"clip": 0.7979,
+"dino": 0.44,
+"mse": 0.1421
+},
+{
+"image": "cats",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7316,
+"dino": 0.4432,
+"mse": 0.1319
+},
+{
+"image": "cats",
+"target": "30split",
+"seed": 1,
+"clip": 0.7917,
+"dino": 0.4587,
+"mse": 0.1206
+},
+{
+"image": "cats",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7484,
+"dino": 0.4849,
+"mse": 0.1255
+},
+{
+"image": "cats",
+"target": "30split",
+"seed": 2,
+"clip": 0.5209,
+"dino": 0.3035,
+"mse": 0.1217
+},
+{
+"image": "cats",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8332,
+"dino": 0.3989,
+"mse": 0.1088
+},
+{
+"image": "living_room",
+"target": "30split",
+"seed": 0,
+"clip": 0.8373,
+"dino": 0.5204,
+"mse": 0.0693
+},
+{
+"image": "living_room",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.8066,
+"dino": 0.4947,
+"mse": 0.0703
+},
+{
+"image": "living_room",
+"target": "30split",
+"seed": 1,
+"clip": 0.8121,
+"dino": 0.5329,
+"mse": 0.0775
+},
+{
+"image": "living_room",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7236,
+"dino": 0.3599,
+"mse": 0.0782
+},
+{
+"image": "living_room",
+"target": "30split",
+"seed": 2,
+"clip": 0.8403,
+"dino": 0.3457,
+"mse": 0.0829
+},
+{
+"image": "living_room",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7739,
+"dino": 0.4503,
+"mse": 0.0818
+},
+{
+"image": "skier",
+"target": "30split",
+"seed": 0,
+"clip": 0.8506,
+"dino": 0.7682,
+"mse": 0.1771
+},
+{
+"image": "skier",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.8718,
+"dino": 0.8257,
+"mse": 0.1685
+},
+{
+"image": "skier",
+"target": "30split",
+"seed": 1,
+"clip": 0.8441,
+"dino": 0.754,
+"mse": 0.193
+},
+{
+"image": "skier",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8628,
+"dino": 0.802,
+"mse": 0.183
+},
+{
+"image": "skier",
+"target": "30split",
+"seed": 2,
+"clip": 0.9006,
+"dino": 0.7407,
+"mse": 0.1474
+},
+{
+"image": "skier",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8806,
+"dino": 0.756,
+"mse": 0.1448
+},
+{
+"image": "tennis_kids",
+"target": "30split",
+"seed": 0,
+"clip": 0.5102,
+"dino": 0.2676,
+"mse": 0.1688
+},
+{
+"image": "tennis_kids",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.571,
+"dino": 0.4089,
+"mse": 0.1639
+},
+{
+"image": "tennis_kids",
+"target": "30split",
+"seed": 1,
+"clip": 0.6863,
+"dino": 0.406,
+"mse": 0.1413
+},
+{
+"image": "tennis_kids",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.5946,
+"dino": 0.4975,
+"mse": 0.1421
+},
+{
+"image": "tennis_kids",
+"target": "30split",
+"seed": 2,
+"clip": 0.5543,
+"dino": 0.5996,
+"mse": 0.1244
+},
+{
+"image": "tennis_kids",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.566,
+"dino": 0.6044,
+"mse": 0.1238
+},
+{
+"image": "bear",
+"target": "30split",
+"seed": 0,
+"clip": 0.9251,
+"dino": 0.8625,
+"mse": 0.1207
+},
+{
+"image": "bear",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.949,
+"dino": 0.8858,
+"mse": 0.1279
+},
+{
+"image": "bear",
+"target": "30split",
+"seed": 1,
+"clip": 0.946,
+"dino": 0.8522,
+"mse": 0.1223
+},
+{
+"image": "bear",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.9516,
+"dino": 0.863,
+"mse": 0.127
+},
+{
+"image": "bear",
+"target": "30split",
+"seed": 2,
+"clip": 0.9435,
+"dino": 0.8537,
+"mse": 0.1255
+},
+{
+"image": "bear",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.9389,
+"dino": 0.8788,
+"mse": 0.1266
+},
+{
+"image": "stop_sign",
+"target": "30split",
+"seed": 0,
+"clip": 0.61,
+"dino": 0.5275,
+"mse": 0.1141
+},
+{
+"image": "stop_sign",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.5205,
+"dino": 0.4111,
+"mse": 0.1201
+},
+{
+"image": "stop_sign",
+"target": "30split",
+"seed": 1,
+"clip": 0.6182,
+"dino": 0.491,
+"mse": 0.137
+},
+{
+"image": "stop_sign",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.667,
+"dino": 0.4883,
+"mse": 0.1314
+},
+{
+"image": "stop_sign",
+"target": "30split",
+"seed": 2,
+"clip": 0.5147,
+"dino": 0.3308,
+"mse": 0.1299
+},
+{
+"image": "stop_sign",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.5534,
+"dino": 0.4233,
+"mse": 0.1199
+},
+{
+"image": "365642",
+"target": "30split",
+"seed": 0,
+"clip": 0.6831,
+"dino": 0.4268,
+"mse": 0.0776
+},
+{
+"image": "365642",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7537,
+"dino": 0.4743,
+"mse": 0.1166
+},
+{
+"image": "365642",
+"target": "30split",
+"seed": 1,
+"clip": 0.6891,
+"dino": 0.5183,
+"mse": 0.0516
+},
+{
+"image": "365642",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.6875,
+"dino": 0.5196,
+"mse": 0.07
+},
+{
+"image": "365642",
+"target": "30split",
+"seed": 2,
+"clip": 0.6751,
+"dino": 0.2481,
+"mse": 0.0536
+},
+{
+"image": "365642",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7529,
+"dino": 0.4291,
+"mse": 0.0818
+},
+{
+"image": "399764",
+"target": "30split",
+"seed": 0,
+"clip": 0.7279,
+"dino": 0.572,
+"mse": 0.1404
+},
+{
+"image": "399764",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7347,
+"dino": 0.593,
+"mse": 0.143
+},
+{
+"image": "399764",
+"target": "30split",
+"seed": 1,
+"clip": 0.7007,
+"dino": 0.5023,
+"mse": 0.1338
+},
+{
+"image": "399764",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7087,
+"dino": 0.5441,
+"mse": 0.125
+},
+{
+"image": "399764",
+"target": "30split",
+"seed": 2,
+"clip": 0.716,
+"dino": 0.5061,
+"mse": 0.1353
+},
+{
+"image": "399764",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7035,
+"dino": 0.6175,
+"mse": 0.143
+},
+{
+"image": "36660",
+"target": "30split",
+"seed": 0,
+"clip": 0.7969,
+"dino": 0.4454,
+"mse": 0.123
+},
+{
+"image": "36660",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7697,
+"dino": 0.5265,
+"mse": 0.1192
+},
+{
+"image": "36660",
+"target": "30split",
+"seed": 1,
+"clip": 0.7519,
+"dino": 0.3844,
+"mse": 0.1062
+},
+{
+"image": "36660",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7406,
+"dino": 0.4389,
+"mse": 0.0984
+},
+{
+"image": "36660",
+"target": "30split",
+"seed": 2,
+"clip": 0.8049,
+"dino": 0.4388,
+"mse": 0.0755
+},
+{
+"image": "36660",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7826,
+"dino": 0.4697,
+"mse": 0.0757
+},
+{
+"image": "244411",
+"target": "30split",
+"seed": 0,
+"clip": 0.7408,
+"dino": 0.2389,
+"mse": 0.1149
+},
+{
+"image": "244411",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7755,
+"dino": 0.554,
+"mse": 0.1049
+},
+{
+"image": "244411",
+"target": "30split",
+"seed": 1,
+"clip": 0.7762,
+"dino": 0.514,
+"mse": 0.0689
+},
+{
+"image": "244411",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8201,
+"dino": 0.7215,
+"mse": 0.0821
+},
+{
+"image": "244411",
+"target": "30split",
+"seed": 2,
+"clip": 0.6808,
+"dino": 0.4715,
+"mse": 0.1161
+},
+{
+"image": "244411",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8248,
+"dino": 0.751,
+"mse": 0.0874
+},
+{
+"image": "484351",
+"target": "30split",
+"seed": 0,
+"clip": 0.6148,
+"dino": 0.6569,
+"mse": 0.1429
+},
+{
+"image": "484351",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.5732,
+"dino": 0.5991,
+"mse": 0.1292
+},
+{
+"image": "484351",
+"target": "30split",
+"seed": 1,
+"clip": 0.6863,
+"dino": 0.6459,
+"mse": 0.1477
+},
+{
+"image": "484351",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.6674,
+"dino": 0.5954,
+"mse": 0.1433
+},
+{
+"image": "484351",
+"target": "30split",
+"seed": 2,
+"clip": 0.6204,
+"dino": 0.6702,
+"mse": 0.1468
+},
+{
+"image": "484351",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7225,
+"dino": 0.6107,
+"mse": 0.1451
+},
+{
+"image": "461275",
+"target": "30split",
+"seed": 0,
+"clip": 0.6982,
+"dino": 0.3694,
+"mse": 0.1758
+},
+{
+"image": "461275",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7306,
+"dino": 0.3359,
+"mse": 0.1656
+},
+{
+"image": "461275",
+"target": "30split",
+"seed": 1,
+"clip": 0.7465,
+"dino": 0.1949,
+"mse": 0.1591
+},
+{
+"image": "461275",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7283,
+"dino": 0.1566,
+"mse": 0.1542
+},
+{
+"image": "461275",
+"target": "30split",
+"seed": 2,
+"clip": 0.7079,
+"dino": 0.3324,
+"mse": 0.1438
+},
+{
+"image": "461275",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7081,
+"dino": 0.2839,
+"mse": 0.1437
+},
+{
+"image": "383621",
+"target": "30split",
+"seed": 0,
+"clip": 0.7248,
+"dino": 0.259,
+"mse": 0.0402
+},
+{
+"image": "383621",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.742,
+"dino": 0.2567,
+"mse": 0.0312
+},
+{
+"image": "383621",
+"target": "30split",
+"seed": 1,
+"clip": 0.6231,
+"dino": 0.0513,
+"mse": 0.03
+},
+{
+"image": "383621",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7541,
+"dino": 0.2873,
+"mse": 0.0325
+},
+{
+"image": "383621",
+"target": "30split",
+"seed": 2,
+"clip": 0.7579,
+"dino": 0.3466,
+"mse": 0.0224
+},
+{
+"image": "383621",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.709,
+"dino": 0.2968,
+"mse": 0.0223
+},
+{
+"image": "288882",
+"target": "30split",
+"seed": 0,
+"clip": 0.8248,
+"dino": 0.6488,
+"mse": 0.0975
+},
+{
+"image": "288882",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.8489,
+"dino": 0.6792,
+"mse": 0.0948
+},
+{
+"image": "288882",
+"target": "30split",
+"seed": 1,
+"clip": 0.8399,
+"dino": 0.5988,
+"mse": 0.1013
+},
+{
+"image": "288882",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8471,
+"dino": 0.6731,
+"mse": 0.093
+},
+{
+"image": "288882",
+"target": "30split",
+"seed": 2,
+"clip": 0.8169,
+"dino": 0.6936,
+"mse": 0.0955
+},
+{
+"image": "288882",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8695,
+"dino": 0.6929,
+"mse": 0.0926
+},
+{
+"image": "453981",
+"target": "30split",
+"seed": 0,
+"clip": 0.7904,
+"dino": 0.4739,
+"mse": 0.132
+},
+{
+"image": "453981",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7591,
+"dino": 0.4391,
+"mse": 0.1103
+},
+{
+"image": "453981",
+"target": "30split",
+"seed": 1,
+"clip": 0.7434,
+"dino": 0.4324,
+"mse": 0.1105
+},
+{
+"image": "453981",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7478,
+"dino": 0.4145,
+"mse": 0.1233
+},
+{
+"image": "453981",
+"target": "30split",
+"seed": 2,
+"clip": 0.758,
+"dino": 0.4352,
+"mse": 0.1066
+},
+{
+"image": "453981",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7777,
+"dino": 0.4463,
+"mse": 0.1126
+},
+{
+"image": "341469",
+"target": "30split",
+"seed": 0,
+"clip": 0.5772,
+"dino": 0.2458,
+"mse": 0.1487
+},
+{
+"image": "341469",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.5465,
+"dino": 0.261,
+"mse": 0.1464
+},
+{
+"image": "341469",
+"target": "30split",
+"seed": 1,
+"clip": 0.6036,
+"dino": 0.3878,
+"mse": 0.1828
+},
+{
+"image": "341469",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.6182,
+"dino": 0.3355,
+"mse": 0.1779
+},
+{
+"image": "341469",
+"target": "30split",
+"seed": 2,
+"clip": 0.584,
+"dino": 0.447,
+"mse": 0.169
+},
+{
+"image": "341469",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.5565,
+"dino": 0.5917,
+"mse": 0.1791
+},
+{
+"image": "557672",
+"target": "30split",
+"seed": 0,
+"clip": 0.798,
+"dino": 0.6846,
+"mse": 0.1851
+},
+{
+"image": "557672",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.8108,
+"dino": 0.6116,
+"mse": 0.1773
+},
+{
+"image": "557672",
+"target": "30split",
+"seed": 1,
+"clip": 0.8443,
+"dino": 0.6817,
+"mse": 0.1654
+},
+{
+"image": "557672",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8371,
+"dino": 0.6963,
+"mse": 0.1675
+},
+{
+"image": "557672",
+"target": "30split",
+"seed": 2,
+"clip": 0.7846,
+"dino": 0.5046,
+"mse": 0.2004
+},
+{
+"image": "557672",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8086,
+"dino": 0.5747,
+"mse": 0.1929
+},
+{
+"image": "206027",
+"target": "30split",
+"seed": 0,
+"clip": 0.6312,
+"dino": 0.5973,
+"mse": 0.1527
+},
+{
+"image": "206027",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.6736,
+"dino": 0.673,
+"mse": 0.1538
+},
+{
+"image": "206027",
+"target": "30split",
+"seed": 1,
+"clip": 0.6151,
+"dino": 0.6237,
+"mse": 0.1509
+},
+{
+"image": "206027",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.6597,
+"dino": 0.6037,
+"mse": 0.1632
+},
+{
+"image": "206027",
+"target": "30split",
+"seed": 2,
+"clip": 0.6196,
+"dino": 0.6272,
+"mse": 0.1658
+},
+{
+"image": "206027",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.6397,
+"dino": 0.5514,
+"mse": 0.1764
+},
+{
+"image": "477955",
+"target": "30split",
+"seed": 0,
+"clip": 0.7746,
+"dino": 0.2762,
+"mse": 0.1557
+},
+{
+"image": "477955",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.804,
+"dino": 0.1791,
+"mse": 0.1624
+},
+{
+"image": "477955",
+"target": "30split",
+"seed": 1,
+"clip": 0.7777,
+"dino": 0.4651,
+"mse": 0.1813
+},
+{
+"image": "477955",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7973,
+"dino": 0.4047,
+"mse": 0.178
+},
+{
+"image": "477955",
+"target": "30split",
+"seed": 2,
+"clip": 0.8312,
+"dino": 0.4404,
+"mse": 0.1287
+},
+{
+"image": "477955",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8248,
+"dino": 0.4306,
+"mse": 0.1205
+},
+{
+"image": "134856",
+"target": "30split",
+"seed": 0,
+"clip": 0.6372,
+"dino": 0.2993,
+"mse": 0.0505
+},
+{
+"image": "134856",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.6776,
+"dino": 0.3058,
+"mse": 0.0655
+},
+{
+"image": "134856",
+"target": "30split",
+"seed": 1,
+"clip": 0.6353,
+"dino": 0.4658,
+"mse": 0.0608
+},
+{
+"image": "134856",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.6039,
+"dino": 0.4312,
+"mse": 0.0567
+},
+{
+"image": "134856",
+"target": "30split",
+"seed": 2,
+"clip": 0.7346,
+"dino": 0.6297,
+"mse": 0.0416
+},
+{
+"image": "134856",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.5967,
+"dino": 0.4463,
+"mse": 0.057
+},
+{
+"image": "267940",
+"target": "30split",
+"seed": 0,
+"clip": 0.7244,
+"dino": 0.1891,
+"mse": 0.1292
+},
+{
+"image": "267940",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.766,
+"dino": 0.4043,
+"mse": 0.1408
+},
+{
+"image": "267940",
+"target": "30split",
+"seed": 1,
+"clip": 0.6705,
+"dino": 0.2089,
+"mse": 0.1346
+},
+{
+"image": "267940",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.755,
+"dino": 0.2611,
+"mse": 0.116
+},
+{
+"image": "267940",
+"target": "30split",
+"seed": 2,
+"clip": 0.7088,
+"dino": 0.2025,
+"mse": 0.1155
+},
+{
+"image": "267940",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8101,
+"dino": 0.4559,
+"mse": 0.1081
+},
+{
+"image": "135561",
+"target": "30split",
+"seed": 0,
+"clip": 0.7588,
+"dino": 0.3347,
+"mse": 0.1349
+},
+{
+"image": "135561",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7172,
+"dino": 0.349,
+"mse": 0.1442
+},
+{
+"image": "135561",
+"target": "30split",
+"seed": 1,
+"clip": 0.7401,
+"dino": 0.3808,
+"mse": 0.1116
+},
+{
+"image": "135561",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7356,
+"dino": 0.4597,
+"mse": 0.1186
+},
+{
+"image": "135561",
+"target": "30split",
+"seed": 2,
+"clip": 0.7091,
+"dino": 0.2945,
+"mse": 0.149
+},
+{
+"image": "135561",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7003,
+"dino": 0.2571,
+"mse": 0.1303
+},
+{
+"image": "91495",
+"target": "30split",
+"seed": 0,
+"clip": 0.7256,
+"dino": 0.7583,
+"mse": 0.1183
+},
+{
+"image": "91495",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7599,
+"dino": 0.8037,
+"mse": 0.1117
+},
+{
+"image": "91495",
+"target": "30split",
+"seed": 1,
+"clip": 0.6988,
+"dino": 0.7727,
+"mse": 0.1431
+},
+{
+"image": "91495",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7165,
+"dino": 0.8108,
+"mse": 0.1519
+},
+{
+"image": "91495",
+"target": "30split",
+"seed": 2,
+"clip": 0.7382,
+"dino": 0.8067,
+"mse": 0.1223
+},
+{
+"image": "91495",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7997,
+"dino": 0.7891,
+"mse": 0.1282
+},
+{
+"image": "235784",
+"target": "30split",
+"seed": 0,
+"clip": 0.8265,
+"dino": 0.5821,
+"mse": 0.153
+},
+{
+"image": "235784",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.8055,
+"dino": 0.4986,
+"mse": 0.1554
+},
+{
+"image": "235784",
+"target": "30split",
+"seed": 1,
+"clip": 0.8904,
+"dino": 0.4639,
+"mse": 0.1191
+},
+{
+"image": "235784",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8634,
+"dino": 0.447,
+"mse": 0.1177
+},
+{
+"image": "235784",
+"target": "30split",
+"seed": 2,
+"clip": 0.8892,
+"dino": 0.5909,
+"mse": 0.0999
+},
+{
+"image": "235784",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.9249,
+"dino": 0.6004,
+"mse": 0.0951
+},
+{
+"image": "506310",
+"target": "30split",
+"seed": 0,
+"clip": 0.7235,
+"dino": 0.1401,
+"mse": 0.1042
+},
+{
+"image": "506310",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7342,
+"dino": 0.0825,
+"mse": 0.1094
+},
+{
+"image": "506310",
+"target": "30split",
+"seed": 1,
+"clip": 0.7039,
+"dino": 0.0489,
+"mse": 0.1037
+},
+{
+"image": "506310",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.677,
+"dino": 0.1303,
+"mse": 0.0977
+},
+{
+"image": "506310",
+"target": "30split",
+"seed": 2,
+"clip": 0.7056,
+"dino": 0.2174,
+"mse": 0.1024
+},
+{
+"image": "506310",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.6585,
+"dino": 0.0881,
+"mse": 0.0895
+},
+{
+"image": "574315",
+"target": "30split",
+"seed": 0,
+"clip": 0.8456,
+"dino": 0.3767,
+"mse": 0.0994
+},
+{
+"image": "574315",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.838,
+"dino": 0.4815,
+"mse": 0.1184
+},
+{
+"image": "574315",
+"target": "30split",
+"seed": 1,
+"clip": 0.8468,
+"dino": 0.6029,
+"mse": 0.1179
+},
+{
+"image": "574315",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8642,
+"dino": 0.5317,
+"mse": 0.1181
+},
+{
+"image": "574315",
+"target": "30split",
+"seed": 2,
+"clip": 0.7823,
+"dino": 0.6257,
+"mse": 0.1238
+},
+{
+"image": "574315",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.8492,
+"dino": 0.6786,
+"mse": 0.1023
+},
+{
+"image": "142585",
+"target": "30split",
+"seed": 0,
+"clip": 0.5798,
+"dino": 0.2377,
+"mse": 0.1392
+},
+{
+"image": "142585",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.548,
+"dino": 0.2658,
+"mse": 0.1443
+},
+{
+"image": "142585",
+"target": "30split",
+"seed": 1,
+"clip": 0.5621,
+"dino": 0.1188,
+"mse": 0.1424
+},
+{
+"image": "142585",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.5557,
+"dino": 0.1657,
+"mse": 0.1383
+},
+{
+"image": "142585",
+"target": "30split",
+"seed": 2,
+"clip": 0.5994,
+"dino": 0.216,
+"mse": 0.1375
+},
+{
+"image": "142585",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.5998,
+"dino": 0.2985,
+"mse": 0.1367
+},
+{
+"image": "293474",
+"target": "30split",
+"seed": 0,
+"clip": 0.7419,
+"dino": 0.6164,
+"mse": 0.105
+},
+{
+"image": "293474",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.8052,
+"dino": 0.7256,
+"mse": 0.1055
+},
+{
+"image": "293474",
+"target": "30split",
+"seed": 1,
+"clip": 0.7402,
+"dino": 0.4575,
+"mse": 0.1347
+},
+{
+"image": "293474",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.6591,
+"dino": 0.4645,
+"mse": 0.1362
+},
+{
+"image": "293474",
+"target": "30split",
+"seed": 2,
+"clip": 0.7168,
+"dino": 0.5023,
+"mse": 0.1161
+},
+{
+"image": "293474",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7267,
+"dino": 0.4557,
+"mse": 0.1044
+},
+{
+"image": "95786",
+"target": "30split",
+"seed": 0,
+"clip": 0.844,
+"dino": 0.4764,
+"mse": 0.1122
+},
+{
+"image": "95786",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.7641,
+"dino": 0.5502,
+"mse": 0.1105
+},
+{
+"image": "95786",
+"target": "30split",
+"seed": 1,
+"clip": 0.8212,
+"dino": 0.6403,
+"mse": 0.1405
+},
+{
+"image": "95786",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.8251,
+"dino": 0.5754,
+"mse": 0.145
+},
+{
+"image": "95786",
+"target": "30split",
+"seed": 2,
+"clip": 0.7481,
+"dino": 0.4479,
+"mse": 0.1306
+},
+{
+"image": "95786",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.7974,
+"dino": 0.5486,
+"mse": 0.1309
+},
+{
+"image": "69356",
+"target": "30split",
+"seed": 0,
+"clip": 0.6838,
+"dino": 0.6314,
+"mse": 0.1264
+},
+{
+"image": "69356",
+"target": "30+empty",
+"seed": 0,
+"clip": 0.6589,
+"dino": 0.6547,
+"mse": 0.1243
+},
+{
+"image": "69356",
+"target": "30split",
+"seed": 1,
+"clip": 0.7104,
+"dino": 0.7304,
+"mse": 0.1264
+},
+{
+"image": "69356",
+"target": "30+empty",
+"seed": 1,
+"clip": 0.7208,
+"dino": 0.7189,
+"mse": 0.1177
+},
+{
+"image": "69356",
+"target": "30split",
+"seed": 2,
+"clip": 0.6993,
+"dino": 0.7399,
+"mse": 0.1193
+},
+{
+"image": "69356",
+"target": "30+empty",
+"seed": 2,
+"clip": 0.6768,
+"dino": 0.6781,
+"mse": 0.1201
+}
+]
+}
